@@ -58,3 +58,28 @@ Not new physics yet: the criterion is a sufficient condition checked on a grid, 
 
   Proxy only: one point, one field, no smearing, no N → ∞ trend.
 - **Arb (Kaggle gcb-arb-certify-milp78): ALL_PASS.** MILP7 winding 0 (107.8 s), MILP8 winding 0 (122.1 s). Both are certified stable. Novelty check and a real (smeared, large-N) fluctuation test are still pending.
+
+## Steps 18–21 (2026-12-06 ~05:30)
+**Novelty check (Haiku, web, abstracts/excerpts only): NOT FOUND.** No paper gives explicit stable 4D GCB coefficients or an optimization/LP search for them. Checked: 1403.1622, 2506.18745 (Boguñá–Krioukov), 2412.14036 (Yeats), 1305.2588, 1311.1701, 2505.22217. Not checked: INSPIRE forward citations, Google Scholar. Arxiv IDs come from the Haiku report and are not re-verified here.
+
+**MILP for L = 9, 10** (`cut_basis10.npz`, n ≤ 10, min(dps − loss) = 58.8; `milp_L910.log`). cut_count gives N = 0, ok for both.
+
+| L | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|
+| min max\|b\| | 90.20 | 32.44 | 17.53 | 10.27 | 6.67 | 4.85 |
+| a | −1.514 | −1.432 | −1.352 | −1.318 | −1.269 | −1.202 |
+
+Successive ratios: 2.78, 1.85, 1.71, 1.54, 1.38. The values are still falling, but the ratio is shrinking, so the decay is slowing. No limit can be inferred from six points. The optima are "equioscillating": several |b_n| equal max|b| (a Chebyshev-like structure). Arb for L = 9, 10: Kaggle `gcb-arb-certify-milp910`, pending.
+
+**Lean `GCBMilp8.lean`** (rounded MILP8r: b₄..b₈ = −411/40, −2749/500, 411/40, 9473/1000, −411/40; b₀..b₃, a ∈ ℚ(√6)). It proves even1 (k = 0, 1, 2), even3 and even2 exactly, plus `coeff_bound`: |b_n| ≤ 10.3 for s ∈ [0.4082, 0.4083]. `lake build` OK, no sorry. MILP8r also gives N = 0 by cut_count. Arb: Kaggle `gcb-arb-certify-milp8r`, pending.
+
+**Smeared fluctuation proxy (local; `fluct_smeared_local.py`, same estimator as kaggle/smeared-fluct but V = 100, 60 sprinklings).** Std as N grows (ε = V/N), with the ratio to minimal in brackets:
+
+| N (ε) | minimal | L5cand | MILP8r |
+|---|---|---|---|
+| 500 (0.2) | 3.41 | 2.90 (0.85) | 1.90 (0.56) |
+| 1000 (0.1) | 2.03 | 1.72 (0.85) | 1.20 (0.59) |
+| 2000 (0.05) | 1.01 | 0.86 (0.85) | 0.59 (0.58) |
+| 4000 (0.025) | 0.76 | 0.59 (0.77) | 0.44 (0.57) |
+
+All three operators' fluctuations **fall with N** at fixed ρ̃ in this range, and MILP8r stays about 0.57× minimal. This is a small-V proxy, not a proof of damping; the large-V GPU run is the other agent's job.

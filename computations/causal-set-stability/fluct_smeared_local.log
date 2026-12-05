@@ -1,0 +1,4 @@
+500 eps=0.200 {'minimal': (np.float64(-0.436), np.float64(3.412), np.float64(1.0)), 'L5cand': (np.float64(-0.293), np.float64(2.897), np.float64(0.85)), 'MILP8r': (np.float64(-0.32), np.float64(1.897), np.float64(0.56))}
+1000 eps=0.100 {'minimal': (np.float64(-0.252), np.float64(2.029), np.float64(1.0)), 'L5cand': (np.float64(-0.204), np.float64(1.715), np.float64(0.85)), 'MILP8r': (np.float64(-0.246), np.float64(1.2), np.float64(0.59))}
+2000 eps=0.050 {'minimal': (np.float64(-0.715), np.float64(1.009), np.float64(1.0)), 'L5cand': (np.float64(-0.585), np.float64(0.861), np.float64(0.85)), 'MILP8r': (np.float64(-0.512), np.float64(0.588), np.float64(0.58))}
+4000 eps=0.025 {'minimal': (np.float64(-0.346), np.float64(0.759), np.float64(1.0)), 'L5cand': (np.float64(-0.312), np.float64(0.585), np.float64(0.77)), 'MILP8r': (np.float64(-0.323), np.float64(0.435), np.float64(0.57))}

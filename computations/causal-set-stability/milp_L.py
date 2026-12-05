@@ -3,7 +3,7 @@ then full-grid cut_count check. Usage: milp_L.py L [L ...]. research/15."""
 import json, sys, os, numpy as np, mpmath as mp
 from scipy.optimize import milp, LinearConstraint, Bounds
 from cut_count import admissible_affine, theta_count, refine_count
-d = np.load("cut_basis8.npz"); XS, RR = d["xs"], d["R"]
+d = np.load(os.environ.get("BASIS", "cut_basis8.npz")); XS, RR = d["xs"], d["R"]
 idx = np.unique(np.linspace(0, len(XS) - 1, int(os.environ.get("NSUB", "900"))).astype(int))
 BMAX = 300.0; res_all = []
 for L in map(int, sys.argv[1:]):

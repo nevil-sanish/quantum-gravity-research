@@ -5,3 +5,4 @@ import QuantumGravity.Statements
 import QuantumGravity.CausalSetStability
 import QuantumGravity.GCBCandidate
 import QuantumGravity.SlitCriterion
+import QuantumGravity.GCBMilp8
