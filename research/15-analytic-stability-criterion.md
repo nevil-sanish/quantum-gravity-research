@@ -40,3 +40,21 @@ Not new physics yet: the criterion is a sufficient condition checked on a grid, 
 - Full-grid check by cut_count.py: both points give **N = 0**, Θ/π = 1.000000, status ok. The quadrant condition fails between subgrid points, so the criterion did not certify them; cut_count does.
 - Arb certificates pushed to Kaggle: `gcb-arb-certify-lp` (LP5, LP6, L3 control) and `gcb-arb-certify-milp6` (MILP6).
 - **Arb result (Kaggle, gcb-arb-certify-lp): ALL_PASS.** LP5 winding 0 (certified, 78.5 s), LP6 winding 0 (certified, 90.3 s), L3 control winding 2. **MILP6 (L = 6, max|b| = 32.44): winding 0, certified (gcb-arb-certify-milp6, ALL_PASS, 90.8 s).** This is an Arb-certified stable 4D GCB with coefficients about 3× smaller than the L = 5 candidate. Novelty check and fluctuation test still pending; until then treat it as a certified candidate, not a claimed solution.
+
+## L = 7, 8 MILP and fluctuation proxy (2026-12-06 ~05:00) — UNVERIFIED
+- `cut_basis8.npz` built locally (`precompute8.py`, n ≤ 8, same 6000-point grid, min(dps − loss) = 54.7 digits, 21 s). `milp_L.py 6 7 8` (900-point subgrid; checked on the full grid with cut_count):
+  - L = 6: reproduces MILP6 (max|b| 32.44).
+  - L = 7: max|b| = **17.53**, a = −1.352, N = 0, Θ/π = 1.000, ok.
+  - L = 8: max|b| = **10.27**, a = −1.318, N = 0, Θ/π = 1.000, ok. b = (0.988, −7.530, 10.275, 2.567, −10.275, −5.498, 10.275, 9.473, −10.275).
+  - For comparison, the minimal (unstable) L = 3 operator has max|b| = 64/√6 ≈ 26.1. So stable operators with *smaller* coefficients than the minimal one exist at L ≥ 7.
+- Fluctuation proxy (`fluct_milp.py`, fluct.py setup: 100 sprinklings, σ = 2, N = 500/1500/3000). Std relative to minimal:
+
+  | Operator | std / minimal std |
+  |---|---|
+  | L5 candidate | 3.35 / 3.68 / 3.95 |
+  | MILP6 | 1.50 / 1.49 / 1.58 |
+  | MILP7 | 0.82 / 0.88 / 0.91 |
+  | MILP8 | **0.51 / 0.64 / 0.60** |
+
+  Proxy only: one point, one field, no smearing, no N → ∞ trend.
+- Arb: L = 7 and 8 points pushed to Kaggle as `gcb-arb-certify-milp78`. Pending.
