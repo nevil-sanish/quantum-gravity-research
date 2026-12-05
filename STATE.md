@@ -1,5 +1,6 @@
-# >>> CLOUD SESSION: START HERE (2026-12-06) <<<
-- Work in the cloud only. Read `CLOUD_SETUP.md`, then `CLAUDE.md`.
+# >>> START HERE (2026-12-06 02:20 IST) <<<
+- **Run LOCALLY only (user, 2026-12-06).** No cloud sessions; `CLOUD_SETUP.md` is unused. Heavy jobs: Kaggle CLI or local under the CLAUDE.md limits.
+- **Model use:** Sonnet for nearly everything (reviews too); Haiku for chores/logs; Opus only if Sonnet fails.
 - **Latest result:** the L = 5 stable 4D GCB candidate is **certified with interval arithmetic** (exactly 0 zeros; Kaggle ALL_PASS). See the top of `research/12`.
 - **Next:**
   1. One Sonnet review of `computations/kaggle/arb-certify/cert.py`'s tail and exterior bounds.
