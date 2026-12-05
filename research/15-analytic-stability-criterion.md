@@ -38,4 +38,5 @@ Not new physics yet: the criterion is a sufficient condition checked on a grid, 
 - L = 5: optimum max|b| = 90.20 (b4 = 78.76, b5 = −27.87). This equals the LP-descent value, so the LP optimum is global within the criterion.
 - **L = 6: max|b| = 32.44**, b = (1.298, −12.959, 32.444, −32.444, −2.970, 32.444, −17.813), a = −1.4325. That is about 3× smaller than the L = 5 candidate (99.3). Smaller |b_n| should mean smaller discrete fluctuations; to be checked.
 - Full-grid check by cut_count.py: both points give **N = 0**, Θ/π = 1.000000, status ok. The quadrant condition fails between subgrid points, so the criterion did not certify them; cut_count does.
-- Arb certificates pushed to Kaggle: `gcb-arb-certify-lp` (LP5, LP6, L3 control) and `gcb-arb-certify-milp6` (MILP6). Pending.
+- Arb certificates pushed to Kaggle: `gcb-arb-certify-lp` (LP5, LP6, L3 control) and `gcb-arb-certify-milp6` (MILP6).
+- **Arb result (Kaggle, gcb-arb-certify-lp): ALL_PASS.** LP5 winding 0 (certified, 78.5 s), LP6 winding 0 (certified, 90.3 s), L3 control winding 2. MILP6 pending.
