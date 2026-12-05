@@ -52,7 +52,7 @@ Take (b₄, b₅) = (86, −30), and
 
 ## 7. Reproducibility
 - Certificate: `computations/kaggle/arb-certify/cert.py` (python-flint 0.9.0, prec 1024).
-- Series derivation: `gcb.py` (not machine-checked).
+- Series derivation: `computations/causal-set-stability/gcb.py` (not machine-checked).
 - Lean: `lean/QuantumGravity/QuantumGravity/GCBCandidate.lean` (`lake build`).
 - Smearing check: `computations/causal-set-stability/smeared_check.py`, `smeared_check.log`.
 - Fluctuation proxy: `computations/causal-set-stability/fluct.py`, `fluct.log`.
