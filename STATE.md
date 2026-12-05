@@ -10,7 +10,7 @@
   3. ✅ (draft) Write up the result (`research/13-result-stable-4d-gcb.md`).
   4. ✅ proxy: candidate std ≈ 3.4–4× minimal (research/13). Heavy jobs → Kaggle only (user, 02:23).
   5. ✅ Step 15 (research/14): smeared (ε) mean spectrum = same g̃ with Z rescaled ⇒ candidate zero-free for all ε (App. dampFluct of 1403.1622; identity checked to 1e-49). OPEN: fluctuation damping of the smeared candidate (sprinkling MC, Kaggle).
-  6. Step 17 (research/15): chose D2 = analytic stability criterion (linear half-plane sufficient condition along the cut, LP, min-|b|). Results (UNVERIFIED): Im-sign criterion impossible at L<=6; quadrant criterion (Re<0 or Im<0 on cut) holds at candidate; LP gives max|b| 90.2 (L5), 89.8 (L6), N=0 by cut_count; Lean SlitCriterion.lean (pointwise lemma). MILP: L6 point max|b| 32.4, N=0 (cut_count), UNVERIFIED; Arb-certified W=0 for LP5, LP6, MILP6 (L6, max|b| 32.4). Next: fluctuation of MILP6 vs (86,-30). BH sub-project still paused.
+  6. Step 17 (research/15): chose D2 = analytic stability criterion (linear half-plane sufficient condition along the cut, LP, min-|b|). Results (UNVERIFIED): Im-sign criterion impossible at L<=6; quadrant criterion (Re<0 or Im<0 on cut) holds at candidate; LP gives max|b| 90.2 (L5), 89.8 (L6), N=0 by cut_count; Lean SlitCriterion.lean (pointwise lemma). MILP: L6 point max|b| 32.4, N=0 (cut_count), UNVERIFIED; Arb-certified W=0 for LP5, LP6, MILP6 (L6, max|b| 32.4). Arb-certified W=0 also MILP7 (max|b| 17.5), MILP8 (max|b| 10.3, fluct proxy ~0.6x minimal). Next: novelty check, smeared large-N fluctuation test of MILP8. BH sub-project still paused.
 - The BH sub-project is paused (resume point in its STATE.md).
 
 # STATE — read this first after a context reset

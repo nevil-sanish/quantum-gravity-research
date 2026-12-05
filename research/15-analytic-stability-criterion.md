@@ -57,4 +57,4 @@ Not new physics yet: the criterion is a sufficient condition checked on a grid, 
   | MILP8 | **0.51 / 0.64 / 0.60** |
 
   Proxy only: one point, one field, no smearing, no N → ∞ trend.
-- Arb: L = 7 and 8 points pushed to Kaggle as `gcb-arb-certify-milp78`. Pending.
+- **Arb (Kaggle gcb-arb-certify-milp78): ALL_PASS.** MILP7 winding 0 (107.8 s), MILP8 winding 0 (122.1 s). Both are certified stable. Novelty check and a real (smeared, large-N) fluctuation test are still pending.

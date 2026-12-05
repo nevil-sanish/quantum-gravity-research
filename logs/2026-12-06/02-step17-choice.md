@@ -14,3 +14,4 @@
 - Kaggle gcb-arb-certify-lp: ALL_PASS (LP5 W=0, LP6 W=0, L3 control W=2).
 - Kaggle gcb-arb-certify-milp6: ALL_PASS (MILP6 L=6 max|b| 32.44, W=0 certified).
 - milp_L 6 7 8: maxabs 32.44/17.53/10.27, N=0 all (cut_count). fluct proxy std/min: MILP6 ~1.5, MILP7 ~0.9, MILP8 ~0.6 (L5cand ~3.7). Kaggle gcb-arb-certify-milp78 pushed.
+- Kaggle gcb-arb-certify-milp78: ALL_PASS (MILP7, MILP8 W=0 certified).
