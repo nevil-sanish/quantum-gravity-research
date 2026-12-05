@@ -32,3 +32,10 @@ Web search ("generalized causal set d'Alembertian stability criterion coefficien
 4. **Lean:** `lean/QuantumGravity/QuantumGravity/SlitCriterion.lean`. `arg_not_mem`: (Re g < 0 ∨ Im g < 0) ⇒ arg g ∉ [0, π/2]. `lake build` OK, no sorry; axioms propext, Classical.choice, Quot.sound. ASSUMED (not in Lean): the cut formula N = Θ/π − 1, and the path-lifting step (a path avoiding the sector has the branch-difference phase change).
 
 Not new physics yet: the criterion is a sufficient condition checked on a grid, and the smaller-|b| points are grid-checked only. Next: Arb-certify the L = 5 LP point with a margin; global MILP over the Re/Im assignment; check whether the quadrant condition is also *necessary* across the L = 5 stable strip (64 points, research/12).
+
+## Global min-|b| MILP (2026-12-06 ~04:40) — UNVERIFIED
+`computations/kaggle/gcb-minb-milp/milp.py` (scipy.milp/HiGHS; quadrant criterion on a 900-point subgrid via one binary per point, a < 0, |b| ≤ 300). It is light: it ran locally in under 60 s, so Kaggle was not needed.
+- L = 5: optimum max|b| = 90.20 (b4 = 78.76, b5 = −27.87). This equals the LP-descent value, so the LP optimum is global within the criterion.
+- **L = 6: max|b| = 32.44**, b = (1.298, −12.959, 32.444, −32.444, −2.970, 32.444, −17.813), a = −1.4325. That is about 3× smaller than the L = 5 candidate (99.3). Smaller |b_n| should mean smaller discrete fluctuations; to be checked.
+- Full-grid check by cut_count.py: both points give **N = 0**, Θ/π = 1.000000, status ok. The quadrant condition fails between subgrid points, so the criterion did not certify them; cut_count does.
+- Arb certificates pushed to Kaggle: `gcb-arb-certify-lp` (LP5, LP6, L3 control) and `gcb-arb-certify-milp6` (MILP6). Pending.

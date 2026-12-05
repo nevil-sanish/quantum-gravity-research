@@ -8,3 +8,6 @@
 - Installed scipy into computations/.venv (uv). lp_halfplane.py: Im-sign LP infeasible L=5,6 both signs, margin 0 and 1e-3.
 - lp_slit.py: candidate satisfies quadrant condition (Re<0 or Im<0); LP descent L=5 max|b| 99.31→90.23, a=-1.520, N=0 ok; L=6 max|b| 89.82, b6=-0.120, N=0 ok. Output lp_slit.json/.log. UNVERIFIED (grid-only, boundary points).
 - Lean SlitCriterion.lean arg_not_mem: lake build "Build completed successfully (18266 jobs)", no sorry, axioms [propext, Classical.choice, Quot.sound].
+## MILP + Arb (~04:40)
+- milp.py local TL=60: L5 max|b| 90.198 (optimal); L6 max|b| 32.444 (optimal on 900-pt subgrid). cut_count full grid: N=0 ok both; quadrant fails between subgrid points.
+- Kaggle pushed: anonymousguy011/gcb-arb-certify-lp (LP5, LP6, L3 control), anonymousguy011/gcb-arb-certify-milp6. Background wait loops running.
