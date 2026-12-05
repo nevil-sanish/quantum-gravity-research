@@ -12,3 +12,4 @@
 - milp.py local TL=60: L5 max|b| 90.198 (optimal); L6 max|b| 32.444 (optimal on 900-pt subgrid). cut_count full grid: N=0 ok both; quadrant fails between subgrid points.
 - Kaggle pushed: anonymousguy011/gcb-arb-certify-lp (LP5, LP6, L3 control), anonymousguy011/gcb-arb-certify-milp6. Background wait loops running.
 - Kaggle gcb-arb-certify-lp: ALL_PASS (LP5 W=0, LP6 W=0, L3 control W=2).
+- Kaggle gcb-arb-certify-milp6: ALL_PASS (MILP6 L=6 max|b| 32.44, W=0 certified).

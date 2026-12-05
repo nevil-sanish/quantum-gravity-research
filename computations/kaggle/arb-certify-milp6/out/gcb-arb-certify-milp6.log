@@ -1,0 +1,26 @@
+[{"stream_name":"stdout","time":7.92464336,"data":"=== MILP6: L=6 free={4: '-2.9703606870409116', 5: '32.44362676748569', 6: '-17.812563268073305'} R=400.0 eps=0.05 prec=1024\n"}
+,{"stream_name":"stdout","time":7.9270507850000005,"data":"  a = [-1.4324773810759245092 +/- 1.49e-20]  b = ['[1.29784548575216 +/- 4.11e-15]', '[-12.9585482981237 +/- 4.90e-14]', '[32.4436267674857 +/- 1.61e-14]', '[-32.4436267674857 +/- 2.96e-14]', '[-2.97036068704091 +/- 1.61e-15]', '[32.4436267674857 +/- 1.01e-14]', '[-17.8125632680733 +/- 5.01e-15]']\n"}
+,{"stream_name":"stdout","time":8.15701107,"data":"  K = 328; IR identities contain exact values: True {'P': '[+/- 5.04e-301]', 'A0': '[+/- 1.64e-301]', 'B0': '[+/- 3.14e-301]', 'B1': '[+/- 1.39e-301]', 'A1+1': '[+/- 1.90e-301]'}\n"}
+,{"stream_name":"stdout","time":13.651554089,"data":"  Mellin normalisation check: mellin (0.256862035167619 + 1.21856489197791e-39j) direct 0.256862035167619\n"}
+,{"stream_name":"stdout","time":19.684589142,"data":"  mellin n=0 done\n"}
+,{"stream_name":"stdout","time":26.497737053,"data":"  mellin n=1 done\n"}
+,{"stream_name":"stdout","time":34.483270394,"data":"  mellin n=2 done\n"}
+,{"stream_name":"stdout","time":43.565537773,"data":"  mellin n=3 done\n"}
+,{"stream_name":"stdout","time":53.865688581,"data":"  mellin n=4 done\n"}
+,{"stream_name":"stdout","time":65.580938211,"data":"  mellin n=5 done\n"}
+,{"stream_name":"stdout","time":78.690890444,"data":"  mellin n=6 done\n"}
+,{"stream_name":"stdout","time":78.691435462,"data":"  exterior |Z|\u003e=400.0: |g-a| \u003c= [0.0033026 +/- 8.16e-9] vs |a| = [-1.4324774 +/- 1.90e-8]: True\n"}
+,{"stream_name":"stdout","time":78.692599788,"data":"  inner disk |Z|\u003c=0.05: |E| \u003c= [0.15282 +/- 1.97e-6]: True\n"}
+,{"stream_name":"stdout","time":84.049488728,"data":"  arc: 64 segments, darg/2pi = [-6.987612111e-7 +/- 1.77e-17]\n"}
+,{"stream_name":"stdout","time":88.453652365,"data":"  upper: 65 segments, darg/2pi = [0.4894380316 +/- 1.90e-11]\n"}
+,{"stream_name":"stdout","time":94.345601027,"data":"  small: 64 segments, darg/2pi = [-0.9788753644 +/- 8.36e-13]\n"}
+,{"stream_name":"stdout","time":98.712067377,"data":"  lower: 65 segments, darg/2pi = [0.4894380316 +/- 1.90e-11]\n"}
+,{"stream_name":"stdout","time":98.712144696,"data":"  winding = [+/- 5.06e-261] -\u003e 0 (certified True); expected 0; PASS=True; 262 evals; 90.8 s\n"}
+,{"stream_name":"stdout","time":98.713121084,"data":"ALL_PASS\n"}
+,{"stream_name":"stderr","time":101.682000617,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":101.682032797,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":102.123819048,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":102.123852189,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":103.363582938,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":104.959918528,"data":"[NbConvertApp] Writing 393472 bytes to __results__.html\n"}
+]
