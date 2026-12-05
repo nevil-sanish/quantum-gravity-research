@@ -10,6 +10,13 @@
 > - **Series against quadrature** on the cut at x = −0.5, −3, −9: they agree to all digits shown.
 > - **Region:** the L = 5 grid (step 2, ±500, a < 0 only; `scan_L5_T500_s2.json`) has **64 N = 0 points in one connected region**, b₄ ∈ [68, 128] and b₅ ∈ [−44, −24]. All have ρ < 0 near 0⁺, and the largest Re g̃ at an Im-zero is between −0.86 and −0.005.
 > - **Novelty check (Haiku, 23:39), done:** no paper found with a stable 4D GCB, or stating that one exists. Screened: all 54 citers of 1403.1622, all 46 citers of 1411.6513, the first 100 citers of 1903.11544, and web searches. INSPIRE queries failed. arXiv:2604.17272 checked by hand: unrelated (relative locality). A Physics StackExchange question (877816) treats the existence of a stable 4D operator as open. Coverage is abstracts only, not full texts.
+> - **Independent hostile Opus review (23:50), done. Verdict: no flaw found.**
+>   - It independently re-solved even1–even3 from the paper: the coefficients match, with residuals below 1e-39.
+>   - Its quadrature of eq. `geng` matches our series to 10 digits, including points near the cut at |Z| = 300 and 1000.
+>   - It confirmed g̃ → −Z near 0 and g̃ ≈ a + 8πb₀/Z² far away. No zeros come from infinity, from near the cut, or from near 0.
+>   - The criterion carries over to any finite L.
+>   - Caveats: this concerns the **continuum-averaged operator only**, and only plane-wave stability. Coefficients up to about 100 worsen Sorkin's fluctuation problem for the discrete operator; quantify this. Quadrature at |Z| = 5000 and 10⁴ timed out.
+>   - **Correct framing:** "a stable continuum-averaged 4D GCB operator at L = 5, answering the remark at ~line 1618 of 1403.1622". It is not stability of causal-set dynamics.
 > - **Still to do before any claim:** direct root-finding (`roots_L5_86_m30.log`); an independent Opus review; a novelty check (papers citing 1403.1622); an Arb-certified zero-free proof; and the caveat that a stable *continuum average* does not by itself make the *discrete* causal-set operator stable.
 > - The original authors (1403.1622, ~line 1618) wrote that they could not find any stable 4D choice. If this survives review, it answers their question **at the level of the continuum-averaged operator**.
 

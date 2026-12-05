@@ -89,6 +89,13 @@ When the user leaves the work running, for example overnight:
 - **Split by size.** Start a new numbered file when the current one passes about 300 lines or 40 KB. Group entries by topic or session.
 - At the end of every task, or whenever a meaningful step finishes, hand a Haiku agent (`model: "haiku"`) a complete factual summary, and have it append to that day's log. Haiku starts without context, so the summary must include file paths, results and dates. Log facts only: never claim something was solved or verified unless it was.
 
+## Git and GitHub (user's instruction, 2026-12-05)
+- The repository is **private**: https://github.com/nevil-sanish/quantum-gravity-research (branch `main`).
+- **Commit and push after every meaningful step and every new finding**: `git add -A && git commit -m "<what changed>" && git push`.
+- Commits are authored as the user, with no Claude trailers.
+- `.gitignore` excludes dependencies only (`.venv/`, `.lake/`, `__pycache__/`). Everything else is pushed.
+- Never commit credentials. The Kaggle and GitHub credentials live outside the repository.
+
 ## Layout
 
 - `research/`: numbered topic notes (`NN-topic.md`).
