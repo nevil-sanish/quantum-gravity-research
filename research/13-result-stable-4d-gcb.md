@@ -58,3 +58,42 @@ Take (b₄, b₅) = (86, −30), and
 - Fluctuation proxy: `computations/causal-set-stability/fluct.py`, `fluct.log`.
 - Smeared analysis: `research/14-smeared-stability.md`.
 - Source papers: `papers/2014-aslanbeigi-saravani-sorkin-generalized-dalembertians/`, `papers/2014-belenchia-benincasa-liberati-nonlocal-scalar-qft/`, `papers/2007-sorkin-locality-intermediate-length-scales/`, `papers/2010-benincasa-dowker-scalar-curvature-causal-set/`.
+
+## 8. A certified low-coefficient stable family, L = 5–14 (added 2026-12-06)
+
+**Criterion.** Along the upper edge of the cut, N = Θ/π − 1. A sufficient condition for N = 0 is that g̃(x + i0) never enters the closed first quadrant (Re g̃ < 0 or Im g̃ < 0 at every point). Then the continuous argument stays inside one slit branch. The simpler "Im g̃ of fixed sign" condition is impossible: the LP is infeasible for L = 5, 6. The quadrant condition is linear in b once each grid point is assigned to Re or Im. So minimizing max|b_n| over IR-admissible b becomes a MILP: one binary per point of a 900-point subgrid, a < 0, solved with HiGHS.
+
+**Results.** Every point below gives N = 0 with the exact cut count on the full 6000-point grid, and is then Arb-certified (keyhole argument principle, interval arithmetic, `cert.py`; winding 0 certified; exterior and inner-disk bounds pass).
+
+| L | min max\|b_n\| | a | Arb certificate (Kaggle) |
+|---|---|---|---|
+| 5 | 90.20 (LP; candidate (86, −30) has 99.3) | −1.520 | gcb-arb-certify-lp |
+| 6 | 32.44 | −1.432 | gcb-arb-certify-milp6 |
+| 7 | 17.53 | −1.352 | gcb-arb-certify-milp78 |
+| 8 | 10.27 (rounded MILP8r: 10.275) | −1.318 | gcb-arb-certify-milp78, gcb-arb-certify-milp8r |
+| 9 | 6.67 | −1.269 | gcb-arb-certify-milp910 |
+| 10 | 4.85 | −1.202 | gcb-arb-certify-milp910 |
+| 11, 13 | 3.87, 2.54 | −1.146, −1.081 | cut count only |
+| 12 | 3.17 | −1.113 | gcb-arb-certify-milp1214 (R = 2000) |
+| 14 | 2.15 | −1.052 | gcb-arb-certify-milp1214 (R = 2000) |
+
+For comparison, the unstable minimal operator has max|b| = 64/√6 ≈ 26.1, so stable operators with smaller coefficients exist from L = 7 on. The optima are bang-bang: almost every |b_n| equals the maximum. The decay of max|b| with L is consistent with roughly L^−2.5 but does not exclude a positive limit (fit unstable). For L ≥ 12 the exterior radius must be raised (400 → 2000).
+
+**Lean.**
+- `SlitCriterion.lean`: the pointwise quadrant ⇒ arg ∉ [0, π/2] step.
+- `GCBMilp8.lean`: exact IR admissibility of MILP8r in ℚ(√6), plus |b_n| ≤ 10.3.
+Both build with no sorry. The cut formula, the path-lifting step and the Γ/ψ reductions are assumed, not proved.
+
+**Fluctuation proxies (not proofs).**
+- Unsmeared single-point proxy, std relative to minimal: MILP6 ≈ 1.5, MILP7 ≈ 0.9, MILP8 ≈ 0.6, versus ≈ 3.7 for the L = 5 candidate.
+- Smeared, small-volume proxy (V = 100, ε = V/N, N = 500–4000): std falls with N for every operator, and MILP8r stays ≈ 0.57× minimal.
+
+**Novelty.** Abstract-level screen of the 70 INSPIRE citers of 1403.1622, plus web searches: no explicit stable 4D GCB coefficients, and no search for any, were found. arXiv:1510.04665 concerns the universal −R/2 curvature term, with no overlap. A web claim of "universal 4D instability" is an unreviewed essay about the minimal operator on hypergraphs, so there is no conflict.
+
+**Caveats.**
+- These are continuum-averaged (mean) spectra; damping of the discrete fluctuations is not proved.
+- The MILP minimum is only within the quadrant criterion.
+- A closed-form all-L family is not found: an ε-smear, truncate and repair attempt is unstable at L ≤ 14.
+- The novelty check reads abstracts only.
+
+Details: research/15.
