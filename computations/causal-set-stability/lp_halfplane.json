@@ -1,0 +1,50 @@
+[
+ {
+  "L": 5,
+  "sign": 1,
+  "margin": 0.0,
+  "status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+ },
+ {
+  "L": 5,
+  "sign": 1,
+  "margin": 0.001,
+  "status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+ },
+ {
+  "L": 5,
+  "sign": -1,
+  "margin": 0.0,
+  "status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+ },
+ {
+  "L": 5,
+  "sign": -1,
+  "margin": 0.001,
+  "status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+ },
+ {
+  "L": 6,
+  "sign": 1,
+  "margin": 0.0,
+  "status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+ },
+ {
+  "L": 6,
+  "sign": 1,
+  "margin": 0.001,
+  "status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+ },
+ {
+  "L": 6,
+  "sign": -1,
+  "margin": 0.0,
+  "status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+ },
+ {
+  "L": 6,
+  "sign": -1,
+  "margin": 0.001,
+  "status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+ }
+]

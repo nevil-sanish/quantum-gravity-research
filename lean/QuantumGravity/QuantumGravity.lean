@@ -4,3 +4,4 @@ import QuantumGravity.Kretschmann
 import QuantumGravity.Statements
 import QuantumGravity.CausalSetStability
 import QuantumGravity.GCBCandidate
+import QuantumGravity.SlitCriterion

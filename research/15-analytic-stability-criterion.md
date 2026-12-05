@@ -21,3 +21,14 @@ Web search ("generalized causal set d'Alembertian stability criterion coefficien
 2. Write g̃ as linear in (b_n): g̃ = g̃_0 + Σ b_n g̃_n. A sufficient condition: Re g̃ < 0 (or a fixed-sign half-plane) along the whole cut ⇒ Θ = π. That is a *linear* inequality family in b, so the stable set contains a convex region computable by LP over a certified grid plus tail bounds.
 3. Minimize ||b|| over that convex region (L = 5, 6); compare with (86, −30).
 4. If the half-plane condition holds at the candidate, state it as a lemma and formalize the reduction (half-plane ⇒ zero winding) in Lean.
+
+## Results (2026-12-06 ~04:10) — all UNVERIFIED
+1. **Real half-plane condition fails.** A path from arg π (g ≈ a < 0) to arg 0 (g ≈ −Z > 0) can only sit in a half-plane bounded by the real axis. LP (`computations/causal-set-stability/lp_halfplane.py`, HiGHS) on the 6000-point cut grid: **infeasible** for L = 5 and 6, both signs, even at margin 0. Im g̃ must change sign on the cut for every admissible b. So no "Im g̃ of fixed sign" criterion exists at L ≤ 6.
+2. **Slit (quadrant) condition works.** Sufficient condition: on the upper cut edge, g̃(x+i0) never lies in the closed first quadrant, i.e. pointwise Re g̃ < 0 or Im g̃ < 0. Then the continuous arg stays in one slit branch ⇒ Θ = no-winding value ⇒ N = 0. **The certified L = 5 candidate (86, −30) satisfies it on the whole grid**: it is a geometric reason for its stability.
+3. **LP descent inside the quadrant cell** (`lp_slit.py`, per-point choice Re<0 / Im<0 fixed from the current curve, minimize max|b_n|, iterate). Every output re-counted with `cut_count.theta_count/refine_count`:
+   - L = 5: b = (1.553, −17.745, 55.762, −90.235, 78.234, −27.569), max|b| 90.2 (candidate: 99.3), a = −1.520, N = 0, Θ/π = 1.000, status ok.
+   - L = 6 (start: candidate with b6 = 0): max|b| 89.8, b6 = −0.120, a = −1.516, N = 0, status ok.
+   - Only a ~10% reduction in max|b|; the LP cell is local (per-point assignment), so this is a local optimum, not a global min-|b|. The optima sit on the cell boundary (margin 0), so they need an Arb certificate before counting as stable.
+4. **Lean:** `lean/QuantumGravity/QuantumGravity/SlitCriterion.lean`. `arg_not_mem`: (Re g < 0 ∨ Im g < 0) ⇒ arg g ∉ [0, π/2]. `lake build` OK, no sorry; axioms propext, Classical.choice, Quot.sound. ASSUMED (not in Lean): the cut formula N = Θ/π − 1, and the path-lifting step (a path avoiding the sector has the branch-difference phase change).
+
+Not new physics yet: the criterion is a sufficient condition checked on a grid, and the smaller-|b| points are grid-checked only. Next: Arb-certify the L = 5 LP point with a margin; global MILP over the Re/Im assignment; check whether the quadrant condition is also *necessary* across the L = 5 stable strip (64 points, research/12).
