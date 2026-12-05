@@ -1,3 +1,13 @@
+# >>> CLOUD SESSION: START HERE (2026-12-06) <<<
+- Work in the cloud only. Read `CLOUD_SETUP.md`, then `CLAUDE.md`.
+- **Latest result:** the L = 5 stable 4D GCB candidate is **certified with interval arithmetic** (exactly 0 zeros; Kaggle ALL_PASS). See the top of `research/12`.
+- **Next:**
+  1. One Sonnet review of `computations/kaggle/arb-certify/cert.py`'s tail and exterior bounds.
+  2. Formalize the IR-identity check and the certified statement's structure in Lean (`lean/QuantumGravity`).
+  3. Write up the result (`research/13-result-stable-4d-gcb.md`).
+  4. Quantify the discrete-operator fluctuation caveat.
+- The BH sub-project is paused (resume point in its STATE.md).
+
 # STATE — read this first after a context reset
 
 Last updated: 2026-12-05 ~23:25 IST. It is short on purpose. For the details, follow the links.

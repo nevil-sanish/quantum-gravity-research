@@ -17,6 +17,13 @@
 >   - The criterion carries over to any finite L.
 >   - Caveats: this concerns the **continuum-averaged operator only**, and only plane-wave stability. Coefficients up to about 100 worsen Sorkin's fluctuation problem for the discrete operator; quantify this. Quadrature at |Z| = 5000 and 10⁴ timed out.
 >   - **Correct framing:** "a stable continuum-averaged 4D GCB operator at L = 5, answering the remark at ~line 1618 of 1403.1622". It is not stability of causal-set dynamics.
+> - **CERTIFIED (Kaggle, 2026-12-06):** `computations/kaggle/arb-certify/cert.py` (python-flint / Arb interval arithmetic, prec 1024; log in `out/gcb-arb-certify.log`). Result: **ALL_PASS**.
+>   - L = 5 candidate: keyhole winding = [± 1.67e-250], so **exactly 0 zeros (certified)**.
+>   - Exterior |Z| ≥ 400 certified zero-free (|g̃ − a| ≤ 0.00442 < |a| = 1.5236, via a Mellin bound).
+>   - Inner disk |Z| ≤ 0.05 certified zero-free (apart from Z = 0).
+>   - IR identities hold exactly.
+>   - Control: the minimal 4D operator is certified to have exactly 2 zeros, matching the paper.
+>   - **Remaining caveats:** the certification script's own tail and exterior bounds have not yet had an independent review; the result concerns the continuum-averaged operator, plane-wave stability only; the discrete-operator fluctuation question is open.
 > - **Still to do before any claim:** direct root-finding (`roots_L5_86_m30.log`); an independent Opus review; a novelty check (papers citing 1403.1622); an Arb-certified zero-free proof; and the caveat that a stable *continuum average* does not by itself make the *discrete* causal-set operator stable.
 > - The original authors (1403.1622, ~line 1618) wrote that they could not find any stable 4D choice. If this survives review, it answers their question **at the level of the continuum-averaged operator**.
 

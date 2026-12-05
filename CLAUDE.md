@@ -7,6 +7,7 @@
 ## Model policy (set by the user)
 
 - **Main session:** Sonnet, with the advisor set to Opus. Start sessions with `/advisor opus`.
+- **Keep Opus to a minimum (user, 2026-12-06).** If Sonnet can do it, including reviews and second opinions, use Sonnet. Use Opus only for genuinely hard reasoning that Sonnet has failed at.
 - **Opus = thinking only. It never writes code or edits files.** Use Opus (the advisor, or an Opus agent told not to edit anything) for proof strategy, physics derivations, reviewing a result, and diagnosing when Sonnet is stuck, failing, or may be hallucinating. Opus returns its reasoning or plan; Sonnet then does the work.
 - **Sonnet = all code and writing.** Lean code, scripts, and research MD notes.
 - **Haiku = small and mechanical jobs.** Web browsing and search, fetching pages, downloading papers, reading or summarizing files, moving and copying files.
