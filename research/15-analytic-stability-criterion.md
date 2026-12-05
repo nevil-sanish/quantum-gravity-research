@@ -69,9 +69,9 @@ Not new physics yet: the criterion is a sufficient condition checked on a grid, 
 | min max\|b\| | 90.20 | 32.44 | 17.53 | 10.27 | 6.67 | 4.85 |
 | a | −1.514 | −1.432 | −1.352 | −1.318 | −1.269 | −1.202 |
 
-Successive ratios: 2.78, 1.85, 1.71, 1.54, 1.38. The values are still falling, but the ratio is shrinking, so the decay is slowing. No limit can be inferred from six points. The optima are "equioscillating": several |b_n| equal max|b| (a Chebyshev-like structure). Arb for L = 9, 10: Kaggle `gcb-arb-certify-milp910`, pending.
+Successive ratios: 2.78, 1.85, 1.71, 1.54, 1.38. The values are still falling, but the ratio is shrinking, so the decay is slowing. No limit can be inferred from six points. The optima are "equioscillating": several |b_n| equal max|b| (a Chebyshev-like structure). **Arb for L = 9, 10: ALL_PASS** (Kaggle `gcb-arb-certify-milp910`; winding 0 certified, 146 s and 164 s).
 
-**Lean `GCBMilp8.lean`** (rounded MILP8r: b₄..b₈ = −411/40, −2749/500, 411/40, 9473/1000, −411/40; b₀..b₃, a ∈ ℚ(√6)). It proves even1 (k = 0, 1, 2), even3 and even2 exactly, plus `coeff_bound`: |b_n| ≤ 10.3 for s ∈ [0.4082, 0.4083]. `lake build` OK, no sorry. MILP8r also gives N = 0 by cut_count. Arb: Kaggle `gcb-arb-certify-milp8r`, pending.
+**Lean `GCBMilp8.lean`** (rounded MILP8r: b₄..b₈ = −411/40, −2749/500, 411/40, 9473/1000, −411/40; b₀..b₃, a ∈ ℚ(√6)). It proves even1 (k = 0, 1, 2), even3 and even2 exactly, plus `coeff_bound`: |b_n| ≤ 10.3 for s ∈ [0.4082, 0.4083]. `lake build` OK, no sorry. MILP8r also gives N = 0 by cut_count. **Arb: MILP8r ALL_PASS** (winding 0 certified, 124 s), so the Lean-checked exact point is the certified one.
 
 **Smeared fluctuation proxy (local; `fluct_smeared_local.py`, same estimator as kaggle/smeared-fluct but V = 100, 60 sprinklings).** Std as N grows (ε = V/N), with the ratio to minimal in brackets:
 

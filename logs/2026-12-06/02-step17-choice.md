@@ -16,3 +16,4 @@
 - milp_L 6 7 8: maxabs 32.44/17.53/10.27, N=0 all (cut_count). fluct proxy std/min: MILP6 ~1.5, MILP7 ~0.9, MILP8 ~0.6 (L5cand ~3.7). Kaggle gcb-arb-certify-milp78 pushed.
 - Kaggle gcb-arb-certify-milp78: ALL_PASS (MILP7, MILP8 W=0 certified).
 - Steps 18-21: Haiku novelty NOT FOUND; MILP L9 6.67, L10 4.85 (N=0); Lean GCBMilp8.lean build OK no sorry; smeared local proxy: std falls with N, MILP8r ~0.57x minimal. Kaggle pending: gcb-arb-certify-milp910, gcb-arb-certify-milp8r.
+- Kaggle ALL_PASS: gcb-arb-certify-milp8r (W=0), gcb-arb-certify-milp910 (L9, L10 W=0).
