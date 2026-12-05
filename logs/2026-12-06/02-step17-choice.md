@@ -19,3 +19,4 @@
 - Kaggle ALL_PASS: gcb-arb-certify-milp8r (W=0), gcb-arb-certify-milp910 (L9, L10 W=0).
 - Steps 22-24: MILP L11-14 maxabs 3.875/3.166/2.542/2.148 N=0; decay fit inconclusive (power ~L^-2.5 vs limit c 0.8-1.6); smeared-truncation family N=2 (negative); INSPIRE 70 citers: not found, read 1510.04665 next; Kaggle gcb-arb-certify-milp1214 pending.
 - gcb-arb-certify-milp1214: v1 R=400 exterior FAIL; v2 R=2000 ALL_PASS (L12, L14 W=0).
+- Step 25: 1510.04665 fetched; universality = -R/2 factor, no stability content. 'Universal instability' = fromcadence.com essay on minimal BDS operator on Wolfram hypergraph; conjectures GCB family sidesteps it. No conflict.
