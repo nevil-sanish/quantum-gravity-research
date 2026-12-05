@@ -21,7 +21,8 @@ Proof structure (every inequality below is evaluated in Arb ball arithmetic):
       Derivative: k-th term of g' is <= k w M lam (2+|l|) r^(k-1); ratio <= 2 q_k; need 2 q_K <= 1/2.
 
 (M) Mellin-Barnes (no cancellation, valid for every Z with |arg Z| <= pi, i.e. including both cut edges):
-      Z^(-1/2) I_n(Z) = (1/2 pi i) int_{Re u = c} F_n(1-u) G(u) Z^(-(u+1)/2) du,  1 < c < p+1, p = 4n+2,
+      Z^(-1/2) I_n(Z) = (1/2 pi i) int_{Re u = c} F_n(1-u) G(u) Z^(-(u+1)/2) du,  1 < c < p+1, p = 4n+2
+    (code: shifts to p+1 < c < p+5 and adds the residue at u = p+1),
       F_n(1-u) = Gamma((p+1-u)/4) / (4 C^((p+1-u)/4)),  G(u) = 2^(u-2) Gamma((u-1)/2) Gamma((u+1)/2)
     (Mellin-Parseval with int s^(u-1) K_1(s) ds = 2^(u-2) Gamma((u-1)/2) Gamma((u+1)/2)).  The three
     Gammas decay like e^(-5 pi |tau|/8), |Z^(-iτ/2)| <= e^(pi|tau|/2), so the integral converges

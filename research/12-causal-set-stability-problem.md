@@ -23,7 +23,8 @@
 >   - Inner disk |Z| ≤ 0.05 certified zero-free (apart from Z = 0).
 >   - IR identities hold exactly.
 >   - Control: the minimal 4D operator is certified to have exactly 2 zeros, matching the paper.
->   - **Remaining caveats:** the certification script's own tail and exterior bounds have not yet had an independent review; the result concerns the continuum-averaged operator, plane-wave stability only; the discrete-operator fluctuation question is open.
+>   - **Certificate bounds reviewed (Sonnet, 2026-12-06): SOUND**; write-up in `research/13`.
+  - **Remaining caveats:** the result concerns the continuum-averaged operator, plane-wave stability only; the discrete-operator fluctuation question is open.
 > - **Still to do before any claim:** direct root-finding (`roots_L5_86_m30.log`); an independent Opus review; a novelty check (papers citing 1403.1622); an Arb-certified zero-free proof; and the caveat that a stable *continuum average* does not by itself make the *discrete* causal-set operator stable.
 > - The original authors (1403.1622, ~line 1618) wrote that they could not find any stable 4D choice. If this survives review, it answers their question **at the level of the continuum-averaged operator**.
 

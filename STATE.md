@@ -3,10 +3,11 @@
 - **Model use:** Sonnet for nearly everything (reviews too); Haiku for chores/logs; Opus only if Sonnet fails.
 - **Latest result:** the L = 5 stable 4D GCB candidate is **certified with interval arithmetic** (exactly 0 zeros; Kaggle ALL_PASS). See the top of `research/12`.
 - **Next:**
-  1. One Sonnet review of `computations/kaggle/arb-certify/cert.py`'s tail and exterior bounds.
-  2. Formalize the IR-identity check and the certified statement's structure in Lean (`lean/QuantumGravity`).
-  3. Write up the result (`research/13-result-stable-4d-gcb.md`).
-  4. Quantify the discrete-operator fluctuation caveat.
+  1. ✅ cert.py review: SOUND (Sonnet, 02:22).
+  2. ✅ (GCBCandidate.lean) Formalize the IR-identity check and the certified statement's structure in Lean (`lean/QuantumGravity`).
+  3. ✅ (draft) Write up the result (`research/13-result-stable-4d-gcb.md`).
+  4. ✅ proxy: candidate std ≈ 3.4–4× minimal (research/13). Heavy jobs → Kaggle only (user, 02:23).
+  5. NEXT: resume BH sub-project (Sonnet review instead of Opus), then pick the next open sub-problem toward R1–R8.
 - The BH sub-project is paused (resume point in its STATE.md).
 
 # STATE — read this first after a context reset
