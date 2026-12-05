@@ -17,7 +17,7 @@
 
 **Goal:** a unified quantum theory of gravity: one consistent framework that contains both quantum mechanics and general relativity. Its precise necessary conditions R1–R8 are in `research/09-precise-qg-statement.md`.
 
-Before starting any new step, answer these questions in `research/10-roadmap-and-path-log.md`:
+**(User, 2026-12-06: do this check only at a dead end or as a final check, not every step.)** Before starting any new step, answer these questions in `research/10-roadmap-and-path-log.md`:
 1. **Does this step move us toward the goal?** Which requirement (R1–R8), or which open problem, does it advance?
 2. **Are we deviating?** Is this a detour, such as infrastructure, re-deriving known results, or polishing? If so, is the detour needed, and what does it unlock?
 3. **What result do we expect** if the step succeeds, and how does it change our chances?
