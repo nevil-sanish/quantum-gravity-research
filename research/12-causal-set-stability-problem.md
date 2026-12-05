@@ -26,6 +26,7 @@
 >   - **Certificate bounds reviewed (Sonnet, 2026-12-06): SOUND**; write-up in `research/13`.
   - **Remaining caveats:** the result concerns the continuum-averaged operator, plane-wave stability only; the discrete-operator fluctuation question is open.
 > - **Still to do before any claim:** direct root-finding (`roots_L5_86_m30.log`); an independent Opus review; a novelty check (papers citing 1403.1622); an Arb-certified zero-free proof; and the caveat that a stable *continuum average* does not by itself make the *discrete* causal-set operator stable.
+> - **Smeared operators (2026-12-06, research/14):** by 1403.1622 App. dampFluct the ε-smeared operator's mean is the same GCB at ρ → ερ, so the candidate is zero-free for every ε (rescaling of Z). Fluctuation damping of the smeared candidate: OPEN.
 > - The original authors (1403.1622, ~line 1618) wrote that they could not find any stable 4D choice. If this survives review, it answers their question **at the level of the continuum-averaged operator**.
 
 ## Why this matters for the unified equation

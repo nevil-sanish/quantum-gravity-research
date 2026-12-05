@@ -1,0 +1,3 @@
+eps=0.5 max rel err 2.75e-49
+eps=0.1 max rel err 3.13e-49
+eps=0.01 max rel err 3.71e-50
