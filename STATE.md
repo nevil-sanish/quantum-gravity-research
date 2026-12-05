@@ -8,7 +8,7 @@
   3. ✅ (draft) Write up the result (`research/13-result-stable-4d-gcb.md`).
   4. ✅ proxy: candidate std ≈ 3.4–4× minimal (research/13). Heavy jobs → Kaggle only (user, 02:23).
   5. ✅ Step 15 (research/14): smeared (ε) mean spectrum = same g̃ with Z rescaled ⇒ candidate zero-free for all ε (App. dampFluct of 1403.1622; identity checked to 1e-49). OPEN: fluctuation damping of the smeared candidate (sprinkling MC, Kaggle).
-  6. NEXT: resume BH sub-project (Sonnet review instead of Opus), then pick the next open sub-problem toward R1–R8.
+  6. Step 17 (research/15): chose D2 = analytic stability criterion (linear half-plane sufficient condition along the cut, LP, min-|b|). Attack begun; nothing proved. BH sub-project still paused.
 - The BH sub-project is paused (resume point in its STATE.md).
 
 # STATE — read this first after a context reset
