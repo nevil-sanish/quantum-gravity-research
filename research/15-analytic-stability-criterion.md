@@ -85,7 +85,7 @@ Successive ratios: 2.78, 1.85, 1.71, 1.54, 1.38. The values are still falling, b
 All three operators' fluctuations **fall with N** at fixed ρ̃ in this range, and MILP8r stays about 0.57× minimal. This is a small-V proxy, not a proof of damping; the large-V GPU run is the other agent's job.
 
 ## Steps 22–24 (2026-12-06 ~06:00)
-**MILP L = 11–14** (`cut_basis14.npz`, n ≤ 14, min(dps − loss) = 68.7; `milp_L11_14.log`). All N = 0 by cut_count, ok. Min max|b| = 3.875, 3.166, 2.542, 2.148, with a = −1.146, −1.113, −1.081, −1.052. Arb for L = 12, 14: Kaggle `gcb-arb-certify-milp1214`, pending.
+**MILP L = 11–14** (`cut_basis14.npz`, n ≤ 14, min(dps − loss) = 68.7; `milp_L11_14.log`). All N = 0 by cut_count, ok. Min max|b| = 3.875, 3.166, 2.542, 2.148, with a = −1.146, −1.113, −1.081, −1.052. Arb for L = 12, 14 (Kaggle `gcb-arb-certify-milp1214`): the first run (R = 400) certified winding 0 but FAILED the exterior bound (|g−a| ≤ 66 and 3.4e4 vs |a| ≈ 1.1; the large-n residue terms grow with n). **The rerun with R = 2000 gives ALL_PASS**: exterior bounds 6.8e-6 and 5.6e-6, winding 0 certified (257 s, 305 s). For L ≥ 12 the exterior radius must grow with L.
 
 **Decay fit, L = 5..14** (max|b| = 90.2, 32.4, 17.5, 10.27, 6.67, 4.85, 3.87, 3.17, 2.54, 2.15):
 - Local exponents −dlog/dlog L: 5.6, 4.0, 4.0, 3.7, 3.0, 2.35, 2.32, 2.74, 2.27.

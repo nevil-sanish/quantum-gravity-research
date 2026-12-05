@@ -1,0 +1,58 @@
+[{"stream_name":"stdout","time":8.296143419,"data":"=== MILP12: L=12 free={4: '0.6783266488504089', 5: '-3.165978933135544', 6: '-3.165978933135544', 7: '-0.5333118919507246', 8: '3.165978933135544', 9: '3.165978933135544', 10: '3.165978933135544', 11: '-2.1078066397473862', 12: '-3.165978933135544'} R=2000.0 eps=0.05 prec=1024\n"}
+,{"stream_name":"stdout","time":8.299704407,"data":"  a = [-1.1130335542293696406 +/- 1.47e-21]  b = ['[0.600269839525544 +/- 7.46e-17]', '[-3.16597893313554 +/- 2.95e-15]', '[1.36252204332216 +/- 3.48e-15]', '[3.16597893313554 +/- 1.50e-15]', '[0.678326648850409 +/- 1.01e-16]', '[-3.16597893313554 +/- 4.01e-15]', '[-3.16597893313554 +/- 4.01e-15]', '[-0.533311891950725 +/- 4.01e-16]', '[3.16597893313554 +/- 4.01e-15]', '[3.16597893313554 +/- 4.01e-15]', '[3.16597893313554 +/- 4.01e-15]', '[-2.10780663974739 +/- 3.81e-15]', '[-3.16597893313554 +/- 4.01e-15]']\n"}
+,{"stream_name":"stdout","time":9.425135566,"data":"  K = 648; IR identities contain exact values: True {'P': '[+/- 1.33e-301]', 'A0': '[+/- 4.32e-302]', 'B0': '[+/- 8.26e-302]', 'B1': '[+/- 3.65e-302]', 'A1+1': '[+/- 5.01e-302]'}\n"}
+,{"stream_name":"stdout","time":15.363510744,"data":"  Mellin normalisation check: mellin (0.256862035167619 + 1.21856489197791e-39j) direct 0.256862035167619\n"}
+,{"stream_name":"stdout","time":21.886008718,"data":"  mellin n=0 done\n"}
+,{"stream_name":"stdout","time":29.242468297,"data":"  mellin n=1 done\n"}
+,{"stream_name":"stdout","time":37.644684089,"data":"  mellin n=2 done\n"}
+,{"stream_name":"stdout","time":47.320507286,"data":"  mellin n=3 done\n"}
+,{"stream_name":"stdout","time":58.198495791,"data":"  mellin n=4 done\n"}
+,{"stream_name":"stdout","time":70.33433934,"data":"  mellin n=5 done\n"}
+,{"stream_name":"stdout","time":84.050969828,"data":"  mellin n=6 done\n"}
+,{"stream_name":"stdout","time":99.051435409,"data":"  mellin n=7 done\n"}
+,{"stream_name":"stdout","time":115.879205161,"data":"  mellin n=8 done\n"}
+,{"stream_name":"stdout","time":134.592520058,"data":"  mellin n=9 done\n"}
+,{"stream_name":"stdout","time":155.521260364,"data":"  mellin n=10 done\n"}
+,{"stream_name":"stdout","time":177.923819337,"data":"  mellin n=11 done\n"}
+,{"stream_name":"stdout","time":201.865535927,"data":"  mellin n=12 done\n"}
+,{"stream_name":"stdout","time":201.867447402,"data":"  exterior |Z|\u003e=2000.0: |g-a| \u003c= [6.7519e-6 +/- 8.21e-12] vs |a| = [-1.1130336 +/- 4.58e-8]: True\n"}
+,{"stream_name":"stdout","time":201.869930426,"data":"  inner disk |Z|\u003c=0.05: |E| \u003c= [0.18942 +/- 1.50e-6]: True\n"}
+,{"stream_name":"stdout","time":217.073014805,"data":"  arc: 64 segments, darg/2pi = [-1.207219243e-22 +/- 3.78e-32]\n"}
+,{"stream_name":"stdout","time":231.154746943,"data":"  upper: 67 segments, darg/2pi = [0.4867209358 +/- 1.93e-11]\n"}
+,{"stream_name":"stdout","time":250.72094017,"data":"  small: 64 segments, darg/2pi = [-0.9734418716 +/- 3.86e-11]\n"}
+,{"stream_name":"stdout","time":265.020135546,"data":"  lower: 67 segments, darg/2pi = [0.4867209358 +/- 1.93e-11]\n"}
+,{"stream_name":"stdout","time":265.020179257,"data":"  winding = [+/- 1.99e-211] -\u003e 0 (certified True); expected 0; PASS=True; 266 evals; 256.7 s\n"}
+,{"stream_name":"stdout","time":265.020898932,"data":"=== MILP14: L=14 free={4: '2.1483179560631425', 5: '-1.2358511296825374', 6: '-2.1483179560631425', 7: '-2.1483179560631425', 8: '-0.457183939723309', 9: '2.1483179560631425', 10: '2.1483179560631425', 11: '2.1483179560631425', 12: '1.3415702916415952', 13: '-2.1483179560631425', 14: '-2.1483179560631425'} R=2000.0 eps=0.05 prec=1024\n"}
+,{"stream_name":"stdout","time":265.023670846,"data":"  a = [-1.0516563738526354895 +/- 2.99e-20]  b = ['[0.498582225149060 +/- 1.57e-16]', '[-2.14831795606315 +/- 2.56e-15]', '[-0.147117447384806 +/- 4.73e-16]', '[2.14831795606314 +/- 4.02e-15]', '[2.14831795606314 +/- 2.51e-15]', '[-1.23585112968254 +/- 2.61e-15]', '[-2.14831795606314 +/- 2.51e-15]', '[-2.14831795606314 +/- 2.51e-15]', '[-0.457183939723309 +/- 1e-20]', '[2.14831795606314 +/- 2.51e-15]', '[2.14831795606314 +/- 2.51e-15]', '[2.14831795606314 +/- 2.51e-15]', '[1.34157029164160 +/- 4.81e-15]', '[-2.14831795606314 +/- 2.51e-15]', '[-2.14831795606314 +/- 2.51e-15]']\n"}
+,{"stream_name":"stdout","time":266.365588473,"data":"  K = 648; IR identities contain exact values: True {'P': '[+/- 1.12e-301]', 'A0': '[+/- 3.64e-302]', 'B0': '[+/- 6.95e-302]', 'B1': '[+/- 3.08e-302]', 'A1+1': '[+/- 4.22e-302]'}\n"}
+,{"stream_name":"stdout","time":271.406396977,"data":"  Mellin normalisation check: mellin (0.256862035167619 + 1.21856489197791e-39j) direct 0.256862035167619\n"}
+,{"stream_name":"stdout","time":277.892157611,"data":"  mellin n=0 done\n"}
+,{"stream_name":"stdout","time":285.098116326,"data":"  mellin n=1 done\n"}
+,{"stream_name":"stdout","time":293.459284767,"data":"  mellin n=2 done\n"}
+,{"stream_name":"stdout","time":302.68985052,"data":"  mellin n=3 done\n"}
+,{"stream_name":"stdout","time":313.246118055,"data":"  mellin n=4 done\n"}
+,{"stream_name":"stdout","time":325.662730491,"data":"  mellin n=5 done\n"}
+,{"stream_name":"stdout","time":339.268753149,"data":"  mellin n=6 done\n"}
+,{"stream_name":"stdout","time":354.589725858,"data":"  mellin n=7 done\n"}
+,{"stream_name":"stdout","time":371.23883046,"data":"  mellin n=8 done\n"}
+,{"stream_name":"stdout","time":389.706892966,"data":"  mellin n=9 done\n"}
+,{"stream_name":"stdout","time":409.715596804,"data":"  mellin n=10 done\n"}
+,{"stream_name":"stdout","time":431.13934823,"data":"  mellin n=11 done\n"}
+,{"stream_name":"stdout","time":454.804100988,"data":"  mellin n=12 done\n"}
+,{"stream_name":"stdout","time":480.740079842,"data":"  mellin n=13 done\n"}
+,{"stream_name":"stdout","time":508.018164666,"data":"  mellin n=14 done\n"}
+,{"stream_name":"stdout","time":508.019795863,"data":"  exterior |Z|\u003e=2000.0: |g-a| \u003c= [5.5984e-6 +/- 2.56e-11] vs |a| = [-1.0516564 +/- 2.62e-8]: True\n"}
+,{"stream_name":"stdout","time":508.022518706,"data":"  inner disk |Z|\u003c=0.05: |E| \u003c= [0.19869 +/- 1.56e-6]: True\n"}
+,{"stream_name":"stdout","time":523.342974953,"data":"  arc: 64 segments, darg/2pi = [4.513318033e-22 +/- 2.96e-32]\n"}
+,{"stream_name":"stdout","time":537.024825622,"data":"  upper: 66 segments, darg/2pi = [0.4860322490 +/- 5.61e-12]\n"}
+,{"stream_name":"stdout","time":556.406948562,"data":"  small: 64 segments, darg/2pi = [-0.9720644980 +/- 1.13e-11]\n"}
+,{"stream_name":"stdout","time":570.363742348,"data":"  lower: 66 segments, darg/2pi = [0.4860322490 +/- 5.61e-12]\n"}
+,{"stream_name":"stdout","time":570.363782492,"data":"  winding = [+/- 5.25e-210] -\u003e 0 (certified True); expected 0; PASS=True; 264 evals; 305.3 s\n"}
+,{"stream_name":"stdout","time":570.365621115,"data":"ALL_PASS\n"}
+,{"stream_name":"stderr","time":573.452698833,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":573.452741328,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":573.882764921,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":573.882805108,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":575.131408065,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":576.784576463,"data":"[NbConvertApp] Writing 395859 bytes to __results__.html\n"}
+]
