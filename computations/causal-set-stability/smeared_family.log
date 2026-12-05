@@ -1,0 +1,16 @@
+10 0.3 repair=1.43e+00 max|b|=1.718 a=-1.129 N= 2 ok
+10 0.5 repair=7.31e-01 max|b|=2.366 a=-1.192 N= 2 ok
+10 0.7 repair=1.86e+00 max|b|=4.450 a=-1.311 N= 2 ok
+12 0.3 repair=8.16e-01 max|b|=1.199 a=-1.060 N= 2 ok
+12 0.5 repair=7.26e-01 max|b|=2.211 a=-1.171 N= 2 ok
+12 0.7 repair=1.00e+00 max|b|=3.845 a=-1.229 N= 2 ok
+14 0.3 repair=4.62e-01 max|b|=0.915 a=-1.011 N= 2 ok
+14 0.5 repair=7.92e-01 max|b|=2.060 a=-1.145 N= 2 ok
+Traceback (most recent call last):
+  File "/home/nevilsanish/NEVIL/code/unsolved problems/computations/causal-set-stability/smeared_family.py", line 19, in <module>
+    if c.get("status") == "check": c = refine_count(XS, RR, b, a)
+                                       ~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/home/nevilsanish/NEVIL/code/unsolved problems/computations/causal-set-stability/cut_count.py", line 282, in refine_count
+    newG.append(xm + R_at(xm)[:len(b)] @ b)
+                     ~~~~~~~~~~~~~~~~~~^~~
+ValueError: matmul: Input operand 1 has a mismatch in its core dimension 0, with gufunc signature (n?,k),(k,m?)->(n?,m?) (size 15 is different from 7)

@@ -83,3 +83,18 @@ Successive ratios: 2.78, 1.85, 1.71, 1.54, 1.38. The values are still falling, b
 | 4000 (0.025) | 0.76 | 0.59 (0.77) | 0.44 (0.57) |
 
 All three operators' fluctuations **fall with N** at fixed ρ̃ in this range, and MILP8r stays about 0.57× minimal. This is a small-V proxy, not a proof of damping; the large-V GPU run is the other agent's job.
+
+## Steps 22–24 (2026-12-06 ~06:00)
+**MILP L = 11–14** (`cut_basis14.npz`, n ≤ 14, min(dps − loss) = 68.7; `milp_L11_14.log`). All N = 0 by cut_count, ok. Min max|b| = 3.875, 3.166, 2.542, 2.148, with a = −1.146, −1.113, −1.081, −1.052. Arb for L = 12, 14: Kaggle `gcb-arb-certify-milp1214`, pending.
+
+**Decay fit, L = 5..14** (max|b| = 90.2, 32.4, 17.5, 10.27, 6.67, 4.85, 3.87, 3.17, 2.54, 2.15):
+- Local exponents −dlog/dlog L: 5.6, 4.0, 4.0, 3.7, 3.0, 2.35, 2.32, 2.74, 2.27.
+- Pure power law: exponent −2.96 (fit L ≥ 7), −2.53 (fit L ≥ 9).
+- A L^−q + c: c = 1.61 ± 0.14 (L ≥ 7) but c = 0.77 ± 0.35 (L ≥ 9). The limit estimate is unstable and drifts down as small L are dropped.
+- **Verdict: inconclusive.** The data fit a decay to 0 roughly like L^−2.3…−2.7 at least as well as a positive limit. Caveats: the MILP enforces the quadrant criterion only on a 900-point subgrid, and the "min" is the minimum *within the quadrant criterion*, not over all stable b.
+- **Structure:** the optima are bang-bang (Chebyshev-like). Almost all of b₁..b_L equal ±max|b|, with 1–3 interior values, and the sign pattern drifts smoothly with L (e.g. L = 14: −,−,+,+,·,−,−,·,+,+,+,·,−,−). This is consistent with L∞-minimization under 4 linear IR constraints plus the quadrant cone.
+
+**Closed-form family attempt (step 23): negative.** Candidate: ε-smear the certified MILP8 base (b̃_n = ε(1−ε)ⁿ Σ C(n,m) b_m (ε/(1−ε))ᵐ, whose mean spectrum is the base's rescaled, research/14), truncate at L, project back onto the IR-admissible space (`smeared_family.py`). For L = 10, 12, 14 and ε = 0.3, 0.5, 0.7, the repair is O(0.5–1.9) and **N = 2 (unstable)** in every case. The truncation tail (1−ε)^L·poly(L) is far from small at L ≤ 14, and the IR normalization (Z-coefficient −1) likely does not commute with the ε-rescaling. The L = 14, ε = 0.7 run hit a cut_count basis-size bug in refine_count (R_at uses NMAX = 6); not rerun.
+- **Proof idea kept (unproved):** take a stable infinite-layer operator whose IR-admissible truncations converge, with |g̃_L − g̃_∞| ≤ δ_L → 0 uniformly on the cut. Rouché against the certified margin min|g̃_∞| on the keyhole contour then gives N = 0 for all L ≥ L₀. Needed: a correctly normalized infinite family (open), and the uniform tail bound.
+
+**Deeper novelty check (Haiku, INSPIRE refersto:recid:1284971 = 70 citers, plus a web search): NOT FOUND.** No explicit stable 4D GCB coefficient set and no search for one. Closest: 1510.04665 (an infinite family of discrete operators meeting the flat-space requirements; **to be read** to rule out overlap), 1510.04656, 1411.2614, 2412.14036, 2506.18745. An unreviewed web page claims a "universality of the 4D discrete d'Alembertian instability"; it is unverified and conflicts with our Arb certificates, so the source must be checked. IDs come from the Haiku report and are not re-verified.
