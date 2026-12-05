@@ -1,0 +1,15 @@
+[PASS] C_4 = pi/24 0.130899693899575
+[PASS] 4D minimal b_n ['1.632993162', '-14.69693846', '26.12789059', '-13.06394529']
+[PASS] 4D minimal a = -4/sqrt6 -1.63299316186
+[PASS] 2D minimal (a,b) = (-2; 4,-8,4) ['-2.0', '4.0', '-8.0', '4.0']
+[PASS] 2D quadrature vs exact at Z=(0.7 + 0.0j) |diff|=1.97e-31
+[PASS] 2D quadrature vs exact at Z=(2.0 + 3.0j) |diff|=6.85e-31
+[PASS] 2D quadrature vs exact at Z=(-5.0 + 1.0e-25j) |diff|=1.97e-30
+[PASS] 2D quadrature vs exact at Z=(-5.0 - 1.0e-25j) |diff|=1.97e-30
+[PASS] 2D quadrature vs exact at Z=(10.0 - 4.0j) |diff|=7.9e-31
+[PASS] 4D series vs quadrature at Z=2+3i 
+[PASS] 4D IR: g~(Z)/(-Z) -> 1 (0.99962128 + 0.0j)
+[PASS] 4D UV asymptotic (-1.63273705263 + 0.0j) vs -1.63273665189
+[PASS] 2D minimal: zeros off Z=0 (argument principle) winding=1.08066e-12 expected 0
+[PASS] 4D minimal: zeros off Z=0 (argument principle) winding=2.0 expected 2
+GATE PASSED

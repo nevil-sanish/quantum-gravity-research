@@ -1,0 +1,55 @@
+# STATE — read this first after a context reset
+
+Last updated: 2026-12-05 ~23:25 IST. It is short on purpose. For the details, follow the links.
+
+## Goal and method
+- **Goal:** a unified quantum gravity theory, meaning one equation or framework E that passes the necessary conditions R1–R8 in `research/09-precise-qg-statement.md`. The candidate "single equations" (the gravitational path integral, Wheeler–DeWitt) already exist; they fail at the Planck scale. See `research/10`.
+- **How we work:** `CLAUDE.md`. Key points:
+  - Model roles: Opus thinks only; Sonnet writes code and docs; Haiku handles web and file chores and writes the log.
+  - Run a path check at every step, logged in `research/10-roadmap-and-path-log.md`.
+  - Get an independent fresh-agent second opinion before every decision.
+  - Report anything newly solved immediately, labelled theoretical or verified.
+  - Write each completed proof in Lean.
+  - Overnight mode is autonomous: no questions, low token use, a 10-minute liveness check on jobs, and kills by PID only.
+- **Full history:** `logs/2026-12-05/` (README index plus files 01–05).
+
+## What exists
+- `research/01–12`: the literature notes, the precise QG statement (09), the roadmap and path log (10), the scorecard of 7 candidates (11), and the current attack (12).
+- `papers/`: 61 paper folders, each with a PDF and a `.md` copy (arXiv LaTeX where available). 11 papers are still missing (`papers/TO_DOWNLOAD.md`).
+- `lean/QuantumGravity/`: Lean 4.36 and Mathlib. `lake build` passes with no `sorry`.
+  - `Schwarzschild.lean`: Ricci = 0. This already existed elsewhere in Lean, so it is a re-derivation.
+  - `Kretschmann.lean`: K = 12 rs²/r⁶, derived from the metric. Textbook value.
+  - `Statements.lean`: the R2, R4 and R5 predicates with two-sided sanity checks.
+  - `CausalSetStability.lean`: Lemma A (see below).
+  - Shell: elan is at `~/.elan/bin`. The user's fish shell needs `fish_add_path ~/.elan/bin`.
+- `computations/causal-set-stability/` with venv `computations/.venv` (mpmath, python-flint, numpy). Run with `python -u`, not `-I`.
+
+## Current attack (step 13): a stable 4D causal-set d'Alembertian
+- **Open problem** (Aslanbeigi–Saravani–Sorkin, arXiv:1403.1622): find IR-admissible 4D GCB coefficients whose spectrum g̃(Z) has no zeros off Z = 0. The full statement and progress log are in `research/12`.
+- **Done:**
+  - The reproduction gate passed 14/14 (minimal 4D has 2 zeros; minimal 2D has 0).
+  - An exact fast series for g̃ in 4D.
+  - L = 4 scan: 2–9 zeros, no stable point. The apparent zeros-0 points were artifacts.
+  - An independent Opus review gave an exact cut formula, N = Θ/π − 1.
+  - **Lemma A:** a > 0 ⇒ unstable. It is elementary, not found in the literature, and does not solve the problem.
+- **Cut-method results (sub-agent, ~23:50):**
+  - The gate passed (identity and counts).
+  - **L = 5 has N = 0 points**: 64 grid points in a strip b₄ ∈ [68, 128], b₅ ∈ [−44, −24], with the best at (86, −30).
+  - A high-dps independent recount gives N = 0, and Re g̃ < 0 at every Im-zero (−0.865).
+  - NM optimum: f = −0.956 at (86.27, −30.20).
+  - L = 6 was not done (local CPU stopped; a Kaggle job if needed).
+  - **UNVERIFIED CANDIDATE**: see the box at the top of `research/12`.
+  - Pending: roots.py, a keyhole check, independent review, a novelty check, an Arb certificate.
+- **If a stable choice appears:** label it an "unverified candidate observation", tell the user, then require two-method agreement, an Arb-certified check, and a novelty check.
+
+## Honest status
+**UNVERIFIED CANDIDATE (23:40):** a stable 4D GCB operator at L = 5 (b₄ = 86, b₅ = −30). Two independent counting methods give 0 unstable zeros, across a whole region of 64 points. Review, novelty check and certification are pending. Details at the top of `research/12`.
+**Nothing open has been solved.** The only new item is Lemma A, a small elementary observation whose novelty is unconfirmed.
+- `black-hole-information-paradox/`: a parallel sub-project, started 2026-12-05, with its own CLAUDE.md, STATE.md, research, papers, lean and logs.
+
+## Resume point (23:46, tokens ran low)
+- Pending: an independent Opus review of the L = 5 candidate (it started ~23:39; its output was not collected before the session paused). **If it's lost, rerun one fresh Opus review with the same brief** (try to break: IR equations, large-|Z| series precision, zeros near the cut or 0, the continuum-vs-discrete caveat).
+- `roots.py 5 86 -30` may still be running (PID 24131), with output in `computations/causal-set-stability/roots_L5_86_m30.log`.
+- Then do an Arb-certified zero-free check, and if everything passes, formalize the IR-equation check in Lean.
+- The BH sub-project (`black-hole-information-paradox/STATE.md`) is waiting on its own Opus review.
+- Heavy compute goes to Kaggle only; the laptop is kept light.

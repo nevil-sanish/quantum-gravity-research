@@ -1,0 +1,4 @@
+# Dependencies only (re-creatable): Python venv, Lean/Mathlib build + packages, caches
+.venv/
+.lake/
+__pycache__/

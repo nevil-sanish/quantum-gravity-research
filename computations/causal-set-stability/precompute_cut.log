@@ -1,0 +1,13 @@
+  0/6000 x=1e-05 loss=0.0 dps=50 t=1s
+  500/6000 x=5.088e-05 loss=0.0 dps=50 t=1s
+  1000/6000 x=0.0002589 loss=0.0 dps=50 t=1s
+  1500/6000 x=0.001317 loss=0.0 dps=50 t=1s
+  2000/6000 x=0.006702 loss=0.0 dps=50 t=1s
+  2500/6000 x=0.0341 loss=0.0 dps=50 t=2s
+  3000/6000 x=0.1735 loss=0.0 dps=50 t=2s
+  3500/6000 x=0.8827 loss=0.0 dps=50 t=2s
+  4000/6000 x=4.491 loss=0.3 dps=51 t=3s
+  4500/6000 x=22.85 loss=2.1 dps=54 t=4s
+  5000/6000 x=116.3 loss=8.7 dps=63 t=5s
+  5500/6000 x=591.5 loss=28.4 dps=88 t=11s
+precompute done: 6000 pts, min(dps - loss) = 49.9 digits, t=29s

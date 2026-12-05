@@ -1,0 +1,64 @@
+# 10 — Roadmap and path log
+
+## Goal
+
+A **unified quantum theory of gravity**: one consistent framework that contains quantum mechanics and general relativity and meets the necessary conditions R1–R8 in `09-precise-qg-statement.md`. As `05` explains, what is missing is a consistent *theory*, not one equation written by combining the two.
+
+**Honest expectation.** A complete theory will not come out of a few sessions. It has resisted about 90 years of work. What *can* realistically come out is progress on one **precisely stated open subproblem**. That is how the AI results on Erdős problems were achieved: by attacking a stated open item, not by trying to "solve all of mathematics".
+
+## The target as a single equation (the user's framing)
+
+The user's goal is **one equation that predicts both quantum mechanics and general relativity**. Candidate single equations already exist:
+
+- **The gravitational path integral:** Z = ∫𝒟g𝒟ψ exp((i/ħ)∫√−g [(c⁴/16πG)R + ℒ_SM]).
+  - As ħ → 0 it gives GR; as G → 0 it gives QM and QFT.
+  - At low energy it already predicts correctly (R4).
+  - At Planck energy it is undefined and non-renormalizable, so it fails R6.
+- **The Wheeler–DeWitt equation:** ĤΨ[g, ψ] = 0. It is mathematically ill-defined, and it has the problem of time.
+
+So the open problem is precisely: **find the single equation E that passes R1–R8**. That means fixing or replacing these candidates so the equation is consistent and finite at all energies, while keeping both limits. Every step in this log is judged by whether it brings us closer to such an E.
+
+## Rules for claiming anything is "solved"
+
+Before reporting any result as solving an open problem, theoretical or Lean-verified, it must pass all five gates:
+1. A 2024-or-later source shows the problem is open.
+2. A complete written derivation is in `research/`, with no hand-waving steps.
+3. It passes the anti-cheat conditions in `09` §3.
+4. An Opus review finds no gap.
+5. A literature search finds no prior result.
+
+Even then, call it an **"unverified candidate result"** until experts confirm it.
+
+## Path log
+
+| Date | Step | Advances | On path? | Verdict |
+|---|---|---|---|---|
+| 2026-12-05 | 01–05: QM, GR, conflict, approaches, history; 55 papers | Literature base for everything | Needed groundwork | ✅ Done |
+| 2026-12-05 | 06, 08: what Lean can verify; how RH and Erdős were done | Method | On path | ✅ Done |
+| 2026-12-05 | 07: Schwarzschild Ricci-flat; Kretschmann derived | Built an R2 *checker* only; advanced no requirement for any candidate | **Detour.** It re-derived 1916-era results, and Ricci-flatness already existed in Lean. | ✅ Finished. **Stop all further GR formalization** (Kerr, FLRW, Physlib port, polishing) unless a chosen attack needs it. |
+| 2026-12-05 | 09: precise statement R1–R8 and Lean harness | Fixes the target, the step the RH work showed is essential | **On path** | ✅ Done (draft; needs physicists' review) |
+| 2026-12-05 | 11: Candidate scorecard (R1–R8 × 7 approaches) and open-problem harvest from our papers | Finds the bottleneck requirement and candidate attacks | **On path**: cheap, and uses the harness on real theories | ✅ Done (`11-scorecard-and-open-problems.md`). True bottlenecks are R6 and R8. |
+| 2026-12-05 | 12: Choose the attack (Opus path check) | Picks one open subproblem | On path | Gate 1 done: A partly addressed (high novelty risk), **B open**, C partly solved. ✅ **User chose B** |
+| 2026-12-05 | 13: Attack B, a stable 4D causal-set d'Alembertian | R3 (flat-space QFT limit) and R1 (stable, well-posed evolution) for causal sets, the candidate with no requirement progress | **On path.** Open according to a 2025/26 check. | ⏳ Step 1: collect the core papers. Step 2: Opus states the precise maths problem. |
+
+**Step 12 reasoning (Opus).**
+- **Dropped: the JT toy model.** It is "known physics, Lean first", the same detour class as 07.
+- **Dropped: Oppenheim classical-quantum items.** That theory gives up R7 by design, so it can never yield an E that passes R1–R8.
+- **Dropped: emergent gravity.** It is not a quantum theory.
+- **Dropped: the asymptotic-safety fixed point beyond truncations.** It is central to R6 but not tractable here.
+- **Shortlist:**
+  - **A.** Asymptotic-safety unitarity and ghost poles (R1). This keeps the single path-integral equation; novelty risk is high.
+  - **B.** A stable 4D causal-set d'Alembertian subfamily (R3/R1). This is the most tractable, and it breaks new ground.
+  - **C.** Growth of the LQG volume spectrum (R1/R6). It may already be solved.
+- **None of these yields the single equation by itself.** Each is progress on one candidate's requirement, which is the realistic route.
+
+## Next decision rule (after step 11)
+
+Opus picks **one attack** and the user chooses between:
+- **(a) An open subproblem inside the leading candidate.** This is the route to genuinely new results. It must be precisely stated, open according to a 2024+ source, and plausibly attackable with a derivation plus Lean.
+- **(b) An exactly solvable toy model of quantum gravity** (for example JT gravity in 2D). There R1, R5 and R7 can all be made precise and checked in Lean. It would be the first time our harness tests an actual quantum gravity model. A prior-art check comes first, because it may be "known physics, Lean first" rather than new.
+
+Each future step gets a row in the path log above **before** it starts.
+| 2026-12-05 23:16 | 13 (cont.): second-opinion review of the stability method | Validates the method; improves it to an exact 1D cut formula; a > 0 lemma | **Agreement** on the method. **Disagreement** on my far-zone check: the reviewer is right, because the cut edges must be included. Resolved by switching to the cut-only formula N = Θ/π − 1. | ✅ Next: cut-method rescan restricted to a < 0, for L = 4, 5, 6, in a fresh sub-session. |
+| 2026-12-05 23:30 | 13 (cont.): L = 4 cut-method rescan | R3/R1 causal sets | On path | ✅ No stable point (min N = 2 over t ∈ [−500, 500], a < 0). ⏳ Next: L = 5, 6. **Queued next attack after B:** black-hole information paradox sub-problems (R7). Harvest precisely stated open items from the island-era papers, do a 2024+ check, get an independent shortlist. |
+| 2026-12-05 23:50 | 13 (cont.): cut gate re-run; L = 5 scan; targeted search | R3/R1 causal sets | On path | ⚠️ Cut gate PASSED (identity and counts; the large-\|x\| quadrature was not finished). **L = 5: min N = 0**, 64 grid points in one strip b₄ ∈ [68, 128], b₅ ∈ [−44, −24]. A high-dps independent recount at (86, −30) gives N = 0. NM optimum f = −0.956 at (86.27, −30.20). **Unverified candidate observation.** L = 6 not completed (local CPU stopped). Next: roots.py, a keyhole check, independent review, a novelty check, an Arb certificate. |
