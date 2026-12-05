@@ -93,6 +93,8 @@ When the user leaves the work running, for example overnight:
 - The repository is **private**: https://github.com/nevil-sanish/quantum-gravity-research (branch `main`).
 - **Commit and push after every meaningful step and every new finding**: `git add -A && git commit -m "<what changed>" && git push`.
 - Commits are authored as the user, with no Claude trailers.
+- **Always work and push on `main`.** No feature branches (overrides the global branch rule for this project).
+- **Never lose a finding.** Every finding, check, review verdict and decision goes into the relevant MD files the moment it happens, in both projects (`research/`, `STATE.md`, `logs/`, and the same for `black-hole-information-paradox/`). Then commit and push.
 - `.gitignore` excludes dependencies only (`.venv/`, `.lake/`, `__pycache__/`). Everything else is pushed.
 - Never commit credentials. The Kaggle and GitHub credentials live outside the repository.
 
