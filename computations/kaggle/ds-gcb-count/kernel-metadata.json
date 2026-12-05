@@ -1,0 +1,13 @@
+{
+ "id": "anonymousguy011/gcb-ds-count",
+ "title": "gcb-ds-count",
+ "code_file": "ds_count.py",
+ "language": "python",
+ "kernel_type": "script",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_internet": true,
+ "dataset_sources": [],
+ "competition_sources": [],
+ "kernel_sources": []
+}
