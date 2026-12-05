@@ -1,4 +1,5 @@
 # >>> START HERE (2026-12-06 02:20 IST) <<<
+- **User rule (2026-12-06 ~04:45):** no per-step path checks or second opinions; only at a dead end. Light compute locally (nice -n 19, OMP_NUM_THREADS=1); only heavy jobs to Kaggle. Keep recording in MD files.
 - **User, 2026-12-06 02:33:** skip per-step path checks and second opinions; do those only at a dead end or as a final check. Light compute runs locally (nice 19, OMP=1); only heavy jobs go to Kaggle.
 - **Run LOCALLY only (user, 2026-12-06).** No cloud sessions; `CLOUD_SETUP.md` is unused. Heavy jobs: Kaggle CLI or local under the CLAUDE.md limits.
 - **Model use:** Sonnet for nearly everything (reviews too); Haiku for chores/logs; Opus only if Sonnet fails.
