@@ -3,7 +3,7 @@
 - **User, 2026-12-06 02:33:** skip per-step path checks and second opinions; do those only at a dead end or as a final check. Light compute runs locally (nice 19, OMP=1); only heavy jobs go to Kaggle.
 - **Run LOCALLY only (user, 2026-12-06).** No cloud sessions; `CLOUD_SETUP.md` is unused. Heavy jobs: Kaggle CLI or local under the CLAUDE.md limits.
 - **Model use:** Sonnet for nearly everything (reviews too); Haiku for chores/logs; Opus only if Sonnet fails.
-- **Step 26 (research/16):** curvature. Crude constant-shift model (−R/2 universal, 1510.04665): dS sign adds no unstable zeros to any certified GCB (L5–L14), minimal keeps 2. UNVERIFIED; next: proper dS-invariant operator.
+- **Step 26 (research/16):** curvature. Crude constant-shift model (−R/2 universal, 1510.04665): dS sign adds no unstable zeros to any certified GCB (L5–L14), minimal keeps 2. UNVERIFIED. Step 27: no dS kernel in the literature; Rouché tolerance ~r² inconclusive; AdS zero = continuum ξ=1/2 coupling below the BF bound (shared by all GCBs, not a defect). Next: derive the dS-invariant mean GCB F(Casimir) from exact dS interval volumes.
 - **Latest result:** the L = 5 stable 4D GCB candidate is **certified with interval arithmetic** (exactly 0 zeros; Kaggle ALL_PASS). See the top of `research/12`.
 - **Next:**
   1. ✅ cert.py review: SOUND (Sonnet, 02:22).

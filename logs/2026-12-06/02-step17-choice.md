@@ -23,3 +23,4 @@
 ## research/13 §8 + step 26 (~07:00)
 - research/13: section 8 (certified family L=5-14, Lean, novelty, caveats) added.
 - research/16 new: crude curvature shift g~ - r. r>0 (dS-like): N=0 for L5cand, MILP6-14; minimal N=2. r<0: +1 universal local mode. Script curved_shift.py, log curved_shift.log.
+- Step 27: no dS GCB kernel found; Rouche tolerance T/r 0.10-0.14 at r=0.1 (inconclusive, near-cut mode); AdS zero = xi=1/2 continuum coupling, m^2=-6/L^2 below BF; universal. Files curved_tolerance.py/.log, research/16.
