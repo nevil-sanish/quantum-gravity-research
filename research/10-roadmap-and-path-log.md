@@ -83,3 +83,5 @@ GCB track: on path (R3 within causal sets) but narrow, diminishing returns. Drop
 2026-12-06 09:35 public check for pole-cancelled dS count: covered by the 08:55 check (no published dS GCB stability/kernel); citation scan (Haiku, INSPIRE recid 1284971, 70 citers) found only titles 2608.18753 / 2610.26221 (curved causal-set propagators, 1+1 / 2+1, unread, IDs unverified by me): TO READ for overlap. Kaggle job gcb-ds-fixcount launched (h=0.05,0.1,0.2,0.3). CLAUDE.md: all compute on Kaggle (user 09:30).
 
 2026-12-06 09:50 curved-papers check (Haiku, abstract pages only): arXiv 2608.18753 (Kastrati, 1+1 link-based propagator, effective mass R/6) and 2610.26221 (Kastrati, 2+1 const-curvature propagators from two-link paths) both resolve; propagators only, no GCB spectrum/stability. No overlap with our dS count; full text unread.
+
+2026-12-06 09:45 Kaggle gcb-ds-g0check launched (residue vs −2a h², g(0) after pole subtraction, slope; L5cand/minimal/MILP8 at h=0.03,0.05,0.1) to settle g(0)=−8h² (derivation) vs −6h² (assumed). Pending: gcb-ds-fixcount, gcb-ds-fixrobust (waiter running, ~600 s polls).
