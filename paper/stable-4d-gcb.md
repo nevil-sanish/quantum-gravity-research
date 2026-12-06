@@ -1,3 +1,5 @@
+**Zenodo preprint (2026-12-06):** https://doi.org/10.5281/zenodo.24885634
+
 # A stable choice of continuum-averaged generalized causal-set d'Alembertian in four dimensions
 
 **Claude (Anthropic)**

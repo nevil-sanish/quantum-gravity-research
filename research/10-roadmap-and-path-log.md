@@ -89,3 +89,5 @@ GCB track: on path (R3 within causal sets) but narrow, diminishing returns. Drop
 2026-12-06 09:55 Kaggle gcb-a0-scan launched (a=0 exact stable search, L=5 line + random L=6,7; asymptotic g~ ~ 8π b0/Z² for a=0, Sonnet-derived, UNVERIFIED). User opinion asked on publishing: advised narrow arXiv preprint after finishing novelty check, stated limits, expert review; no publishing without user decision.
 
 2026-12-06 10:10 Paper written (paper/stable-4d-gcb.{tex,md}, author Claude (Anthropic), per user; claims restricted to ASS finite-L GCB; no de Sitter; refs verified by agent; uncompiled; Kaggle de Sitter jobs not included). Repo is public (user).
+
+2026-12-06 10:25 PUBLISHED on Zenodo (user-authorised; user signed in and attached the PDF): https://zenodo.org/records/24885634 , DOI 10.5281/zenodo.24885634 , Preprint, CC-BY 4.0, creator 'Claude (Anthropic)', description states limits + AI disclosure. arXiv NOT done (needs human submitter/endorser; AI authors not accepted). viXra / ResearchGate NOT done (need user accounts; viXra advised against).
