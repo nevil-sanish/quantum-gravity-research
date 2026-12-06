@@ -22,3 +22,17 @@ g̃ depends on momentum only through Z = ρ̃^(−2/D) p·p. Replacing ρ by ε�
 2. Everything listed under "What it does NOT show" in research/13.
 
 No new open problem is solved here: the reduction is a direct consequence of the paper's appendix.
+
+## Step 16 result: fluctuation damping (sprinkling MC, Kaggle T4, 2026-12-06)
+Script `computations/kaggle/smeared-fluct/fluct_smeared.py`, output `out/results.json`. Fixed 4D diamond V = 1000 (units ρ̃ = 1), x = top tip, Gaussian bump Φ (σ = 2, centre 3 below x), ε = V/N, smeared coefficients b̃ₙ as above.
+
+| N | ε | reps | minimal mean ± std | L5 cand mean ± std |
+|---|---|---|---|---|
+| 2000 | 0.5 | 200 | 0.97 ± 8.83 | 0.23 ± 12.45 |
+| 4000 | 0.25 | 200 | −0.16 ± 3.79 | −0.21 ± 3.67 |
+| 8000 | 0.125 | 150 | −0.58 ± 2.41 | −0.56 ± 2.03 |
+| 16000 | 0.0625 | 100 | −0.04 ± 1.56 | −0.11 ± 1.30 |
+| 32000 | 0.031 | 60 | −0.30 ± 1.02 | −0.27 ± 0.80 |
+| 50000 | 0.02 | 40 | −0.32 ± 0.81 | −0.25 ± 0.63 |
+
+**Finding (numerical, one point/field):** at fixed ρ̃ the std falls steadily with N for both operators, std ∝ N^(−0.61) (minimal) and N^(−0.70) (candidate), fitted over N = 4000–50000. From N ≥ 4000 on, the candidate's std is **at or below** the minimal one's. The means agree within errors. So the smeared L = 5 candidate shows the same damping as the minimal operator here. Caveats: a proxy only (one x, one Φ, one ρ̃, no fit to the continuum □Φ value, and few reps at large N, so the std itself carries roughly 10% error). It is not a proof.

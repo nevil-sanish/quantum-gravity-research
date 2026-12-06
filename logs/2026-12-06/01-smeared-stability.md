@@ -7,3 +7,9 @@
 - Files: research/14-smeared-stability.md (new), research/12 (box line), STATE.md, research/10.
 - Open: fluctuation damping of the smeared candidate (sprinkling MC).
 - Log written directly by the Sonnet sub-agent (not Haiku) to save tokens.
+
+## Step 16 — smeared fluctuation MC (Kaggle)
+- Path-check row added to research/10. New script computations/kaggle/smeared-fluct/fluct_smeared.py (torch GPU, private kernel anonymousguy011/gcb-smeared-fluct, version 1, COMPLETE).
+- Results (std over sprinklings, minimal / candidate): N=2000 8.83/12.45; 4000 3.79/3.67; 8000 2.41/2.03; 16000 1.56/1.30; 32000 1.02/0.80; 50000 0.81/0.63.
+- Both damped (∝N^-0.61 / N^-0.70). Candidate ≤ minimal from N≥4000. Proxy only (one point, one field). Written to research/14 and STATE.md.
+- Rule changes from the coordinator: Kaggle is polled with one background loop at 300 s intervals; path checks and second opinions are now done only at dead ends; light compute runs locally.
