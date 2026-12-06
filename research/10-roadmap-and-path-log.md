@@ -79,3 +79,5 @@ Rule added to CLAUDE.md (item 0 under "Proving anything new"): check public sour
 GCB track: on path (R3 within causal sets) but narrow, diminishing returns. Dropped: L=11/13 certs, coefficient-decay fit (polish). dS count (Kaggle gcb-ds-count) = last informative test here; re-check the pole correction (zeros = winding + 1) before interpreting. Next on-path question: discrete level (fluctuations/dynamics). To do: full-text novelty check (Glaser/Dowker–Glaser, Belenchia, 2018+ GCB papers).
 
 2026-12-06 09:30 novelty: full-text check found no pre-emption (details research/13 §10); gaps listed there.
+
+2026-12-06 09:35 public check for pole-cancelled dS count: covered by the 08:55 check (no published dS GCB stability/kernel); citation scan (Haiku, INSPIRE recid 1284971, 70 citers) found only titles 2608.18753 / 2610.26221 (curved causal-set propagators, 1+1 / 2+1, unread, IDs unverified by me): TO READ for overlap. Kaggle job gcb-ds-fixcount launched (h=0.05,0.1,0.2,0.3). CLAUDE.md: all compute on Kaggle (user 09:30).

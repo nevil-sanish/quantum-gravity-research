@@ -50,6 +50,8 @@ When the user leaves the work running, for example overnight:
   - Use at most 12 worker processes in total across all sessions.
   - Launch heavy jobs with `nice -n 19`.
   - Check `uptime` load. If the load average goes above about 20, cut the workers.
+- **ALL compute runs on Kaggle, none on the laptop (user, 2026-12-06 09:30; overrides the earlier "light checks locally").** The laptop CPU runs hot and its life matters. Run every Python/mpmath/Arb job, scan and numeric check as a Kaggle kernel (CPU or GPU). Locally only: file edits, git, `lake build`/Lean, Kaggle CLI calls, and trivial one-liners lasting seconds. Subagents must not run compute locally either.
+- **If anything unsolved turns up other than the 4D stable-GCB result, tell the user IMMEDIATELY** (label theoretical/verified), before continuing.
 - **Offload heavy jobs to Kaggle instead of the user's laptop** (user's instruction, 2026-12-05). The Kaggle CLI is at `~/.local/bin/kaggle` and already authenticated.
   - Never print, copy or upload the credentials file.
   - Workflow: put the script and its inputs in a folder `computations/kaggle/<job>/` with a `kernel-metadata.json`:
