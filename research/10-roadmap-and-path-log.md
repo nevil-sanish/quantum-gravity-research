@@ -85,3 +85,5 @@ GCB track: on path (R3 within causal sets) but narrow, diminishing returns. Drop
 2026-12-06 09:50 curved-papers check (Haiku, abstract pages only): arXiv 2608.18753 (Kastrati, 1+1 link-based propagator, effective mass R/6) and 2610.26221 (Kastrati, 2+1 const-curvature propagators from two-link paths) both resolve; propagators only, no GCB spectrum/stability. No overlap with our dS count; full text unread.
 
 2026-12-06 09:45 Kaggle gcb-ds-g0check launched (residue vs −2a h², g(0) after pole subtraction, slope; L5cand/minimal/MILP8 at h=0.03,0.05,0.1) to settle g(0)=−8h² (derivation) vs −6h² (assumed). Pending: gcb-ds-fixcount, gcb-ds-fixrobust (waiter running, ~600 s polls).
+
+2026-12-06 09:55 Kaggle gcb-a0-scan launched (a=0 exact stable search, L=5 line + random L=6,7; asymptotic g~ ~ 8π b0/Z² for a=0, Sonnet-derived, UNVERIFIED). User opinion asked on publishing: advised narrow arXiv preprint after finishing novelty check, stated limits, expert review; no publishing without user decision.

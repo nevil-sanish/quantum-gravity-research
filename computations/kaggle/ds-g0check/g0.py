@@ -93,7 +93,7 @@ def g0(name,h):
     n=len(OPS[name]); b=[mp.mpf(x) for x in OPS[name]]; a=mp.mpf(AS[name])
     out={}
     Zr=mp.mpf("1e-9"); R=[Zr*x for x in basis(Zr,h,n-1)]
-    res=mp.fsum(x*y for x,y in zip(b,R)); out["residue"]=float(res); out["pred_-2a h2"]=float(-2*a*h*h)
+    res=mp.fsum(x*y for x,y in zip(b,R)); out["residue"]=float(mp.re(res)); out["pred_-2a h2"]=float(-2*a*h*h)
     # subtract pole at several small Z, extrapolate g(Z)-res/Z to Z->0
     vals=[]
     for Z in (mp.mpf("1e-4"),mp.mpf("1e-5"),mp.mpf("1e-6")):

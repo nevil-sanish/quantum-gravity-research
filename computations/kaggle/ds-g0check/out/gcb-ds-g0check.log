@@ -1,0 +1,15 @@
+[{"stream_name":"stderr","time":11.024754991,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":11.026699905,"data":"  File \"/kaggle/src/script.py\", line 109, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":11.02674869,"data":"    res[\"%s_h%s\"%(name,h)]=g0(name,h); print(name,h,res[\"%s_h%s\"%(name,h)],flush=True)\n"}
+,{"stream_name":"stderr","time":11.026754904,"data":"                           ~~^^^^^^^^\n"}
+,{"stream_name":"stderr","time":11.026759482,"data":"  File \"/kaggle/src/script.py\", line 96, in g0\n"}
+,{"stream_name":"stderr","time":11.026764411,"data":"    res=mp.fsum(x*y for x,y in zip(b,R)); out[\"residue\"]=float(res); out[\"pred_-2a h2\"]=float(-2*a*h*h)\n"}
+,{"stream_name":"stderr","time":11.026769306,"data":"                                                         ~~~~~^^^^^\n"}
+,{"stream_name":"stderr","time":11.026774312,"data":"TypeError: float() argument must be a string or a real number, not 'mpc'\n"}
+,{"stream_name":"stderr","time":14.297382658,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":14.297420832,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":14.874224507,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":14.874259227,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":17.378263009,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":19.09214097,"data":"[NbConvertApp] Writing 318993 bytes to __results__.html\n"}
+]
