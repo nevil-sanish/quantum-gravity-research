@@ -71,7 +71,9 @@ Last updated: 2026-12-05 ~23:25 IST. It is short on purpose. For the details, fo
 
 - 2026-12-06 08:55: public-availability check done for dS zero count (nothing public; see research/10). CLAUDE.md rule added.
 
-## Handoff (2026-12-06 08:55)
+## dS count RESULT (09:11): Kaggle done, NOT a clean stable count (all operators gain zeros; certified = minimal − 2; extra zero likely IR-pole artifact). See research/16 Step 28 RESULT. Do not claim dS stability. Novelty full-text check: no pre-emption (research/13 §10).
+
+## Handoff (2026-12-06 08:55, partly superseded)
 - Kaggle job `anonymousguy011/gcb-ds-count` (dS zero count) running since 03:30 IST; fetch with: kaggle kernels output anonymousguy011/gcb-ds-count -p computations/kaggle/ds-gcb-count/out. If past ~12h or failed, rerun reduced locally (nice -n 19, OMP_NUM_THREADS=1).
 - On result: record in research/16, STATE.md, logs; commit and push.
 - No background agents or waiters survive a new session. Reboot killed earlier ones.

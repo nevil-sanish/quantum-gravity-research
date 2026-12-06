@@ -47,3 +47,12 @@ Code: `computations/causal-set-stability/ds_gcb.py`, check `ds_check.py`.
 3. **Flat limit verified.** B_n^dS/B_n^flat at Z = 0.5 and Z = −2 + i is 1 − O(10⁻⁶) at h = 10⁻³ and 1 ± O(10⁻³) at h = 0.05. That is an O(h²) correction, as expected.
 4. **New observation (UNVERIFIED): an IR pole at Z = 0.** In flat space the 1/Z pole of each B_n cancels in g̃ through the IR condition even1 (k = 0). In dS the 1/Z part of f is (−4πh²/Z) Q¹₁/sinh rather than 4π/(Zt²), so the same b_n leave a residue ∝ h². Numerically, MILP8 gives g_dS(10⁻⁴) = 65 at h = 0.05 and 918 at h = 0.2, so the residue is ≈ 2.6h². Physically: on the full dS past cone (infinite hyperboloids) the mean GCB acting on the massless (constant) mode diverges unless an h-dependent IR condition holds. This matches Belenchia's restriction to a finite neighbourhood (1510.04665, region W₁, "could be relaxed by including regions W₂,₃"). The pole is not an instability; the zero count below corrects for it (zeros = winding + 1).
 5. **Zero count in ℂ∖(−∞, −9h²/4]** for minimal, L5cand and MILP6–14 at h = 0.1 and 0.3: argument principle on a keyhole (|Z| ≤ 60, 390 points, non-rigorous). Kaggle `gcb-ds-count`, running.
+
+## Step 28 RESULT: dS zero count (Kaggle gcb-ds-count COMPLETE, 2026-12-06 09:11; `computations/kaggle/ds-gcb-count/out/ds_count.json`)
+Zeros in ℂ∖(−∞,−9h²/4] = keyhole winding + 1 (pole correction). NON-RIGOROUS (390 pts, |Z|≤60; maxstep ≈1.1–1.3 at h=0.1, up to 2.9 for L11–14 at h=0.3 = under-resolved).
+| operator | flat | h=0.1 | h=0.3 |
+|---|---|---|---|
+| minimal | 2 | 3 | 5 |
+| L5cand, MILP6–10 | 0 | 1 | 3 |
+| MILP11–14 | 0 | 1 | 5 (under-resolved) |
+**Reading (UNVERIFIED):** dS does NOT give a clean "stable" count: every operator, minimal included, gains zeros. Certified operators have 2 fewer than minimal at both h (L5–10), the same offset as flat. The extra zero(s) plausibly come from the unresolved IR pole (residue ≈ 2.6h² at Z=0): g ≈ c/Z − Z has a zero near Z = ±√c ≈ 1.6h, i.e. a real positive-Z zero, an artifact of the infinite-past-cone mean GCB failing the IR condition, not (yet) a physical dS instability. NOT shown: that these zeros are physical; that the pole correction (+1) is right. Next (on-path, light): impose an h-dependent IR condition (cancel the h² residue by adjusting b) or restrict to a finite region (Belenchia W₁), recount with finer grid; locate the zero(s) to see if real positive. Claim to avoid: "stable in de Sitter".
