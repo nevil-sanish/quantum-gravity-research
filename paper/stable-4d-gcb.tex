@@ -1,0 +1,101 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,booktabs,hyperref}
+\usepackage[margin=1in]{geometry}
+\title{A stable choice of continuum-averaged generalized causal-set d'Alembertian in four dimensions}
+\author{Nevil Sanish}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Aslanbeigi, Saravani and Sorkin (ASS) introduced a family of generalized causal-set d'Alembertians and reported that, in four dimensions, they had not found any choice of coefficients for which the \emph{continuum-averaged} operator is stable. We exhibit such a choice. For $L=5$ we give coefficients in $\mathbb{Q}(\sqrt6)$ that satisfy the infrared (IR) equations exactly, so that the continuum average reproduces $\Box$, and whose momentum-space function $\tilde g(Z)$ has no zeros on $\mathbb{C}\setminus(-\infty,0]$ other than $Z=0$. By the ASS criterion there are then no unstable plane-wave modes. The zero count is a \emph{computer-assisted interval-arithmetic certificate} (Arb), not a classical proof; the IR identities are checked in Lean~4, but the derivation of the series representation of $\tilde g$ is \emph{not} machine-checked. We also list certified stable choices with smaller coefficients for $L$ up to 14. The result concerns the continuum average and plane-wave modes only. We make no claim about stability of the discrete causal-set operator, and no claim about quantum gravity.
+\end{abstract}
+
+\section{Introduction}
+In causal-set theory, retarded linear operators built from counting causal intervals give discrete analogues of the d'Alembertian $\Box$ \cite{Sorkin2007,BenincasaDowker2010,DowkerGlaser2013,Glaser2013}. ASS \cite{ASS} generalised these to a family with coefficients $b_0,\dots,b_L$ and $a$, and analysed the stability of the continuum average through the zeros of a momentum-space function $\tilde g(Z)$, $Z=\rho^{-2/D}\,p\cdot p$. They state that, in four dimensions, they have not been able to find any choice making the averaged operator stable. This note gives one, at the level of the continuum average. Throughout, ``stable'' means exactly the ASS plane-wave criterion of Sec.~\ref{sec:setup}.
+
+\section{Setup}\label{sec:setup}
+The operator family is the ASS family with $D=4$, $L=5$. The IR equations of ASS (the conditions \texttt{even1} for $k=0,1,2$, \texttt{even2}, \texttt{even3}) fix $b_0,\dots,b_3$ and $a$ given $(b_4,b_5)$ and guarantee that the continuum average of the operator gives $\Box$ in the IR. The stability criterion of ASS is: if $\tilde g(Z)$ has no zeros on $\mathbb{C}\setminus(-\infty,0]$ other than $Z=0$, there are no unstable plane-wave modes. Smaller coefficient sets for higher $L$ are treated in Sec.~\ref{sec:family}.
+
+\section{Result}
+Take $(b_4,b_5)=(86,-30)$ and
+\begin{align*}
+b&=\Big(-\tfrac{3}{64}+\tfrac{4}{\sqrt6},\ -\tfrac{253}{64}-\tfrac{36}{\sqrt6},\ \tfrac{137}{4}+\tfrac{64}{\sqrt6},\ -\tfrac{345}{4}-\tfrac{32}{\sqrt6},\ 86,\ -30\Big),\\
+a&=\tfrac{7}{64}-\tfrac{4}{\sqrt6}\approx-1.5236 .
+\end{align*}
+\textbf{Statement.} (i) The IR equations hold exactly. (ii) $\tilde g(Z)$ has no zeros on $\mathbb{C}\setminus(-\infty,0]$ other than $Z=0$ (certified numerically with interval arithmetic), hence no unstable plane-wave modes by the ASS criterion. (iii) A connected region of 64 grid points, $b_4\in[68,128]$, $b_5\in[-44,-24]$, gives zero count $0$ by an independent cut-formula count (not itself certified).
+
+\section{Method}
+\paragraph{Series form.} $\tilde g(Z)=a+P/Z+\sum_k (A_k+B_k\ln Z)Z^k$. The IR equations give the exact identities $P=B_0=B_1=A_0=0$ and $A_1=-1$, so $\tilde g(Z)=-Z+\sum_{k\ge2}(A_k+B_k\ln Z)Z^k$. The code checks that the Arb enclosures contain these exact values and then uses them. The tail $k\ge K$ is bounded using a Wendel ratio bound.
+
+\paragraph{Arb certificate} (python-flint 0.9.0, precision 1024 bits, all checks pass).
+(M) A Mellin--Barnes representation, absolutely convergent up to both edges of the cut, gives explicit bounds on $|\tilde g-a|$ and $|\tilde g'|$.
+(E) Exterior $|Z|\ge400$: $|\tilde g-a|<|a|$, so no zeros.
+(D) Inner disk $0<|Z|\le\epsilon$: $\tilde g=-Z(1-E)$ with a series bound $|E|<1$, so no zeros.
+(W) Keyhole winding: big arc, both cut edges ($\ln|x|\pm i\pi$), small arc. Each segment is accepted only if a rigorous disk bound keeps $\tilde g$ away from $0$, so each argument increment lies in $(-\pi/2,\pi/2)$. The resulting winding is $0\pm10^{-250}$, i.e.\ exactly zero zeros.
+As a control, the minimal $L=3$ operator certifies to exactly two zeros, as ASS report.
+
+\section{Checks}
+An independent review of the argument and a separate hand review of the certificate script found no flaw. Gaps they noted: $\tilde g-a=\sum_n b_n c_n Z^{-1/2}I_n$ was checked only numerically, and the derivation from the ASS integral representation and the right-hand side of \texttt{even3} are taken from ASS. In Lean~4 (Mathlib) the five IR rows are proved exactly in $\mathbb{Q}(\sqrt6)$ with no \texttt{sorry}; the reduction from the $\Gamma/\psi$ form to rational rows is an assumed standard identity.
+
+\paragraph{Series versus quadrature.} Direct quadrature of the ASS integral representation and the series used in the certificate (11 points including both cut edges, small and large $|Z|$, mpmath 30 digits) agree to relative error $1.6\times10^{-25}$. This closes the one-point gap numerically; it is not a proof.
+
+\paragraph{Smearing.} By the appendix of ASS (generalising Sorkin \cite{Sorkin2007}), smeared coefficients $\tilde b_n=\epsilon(1-\epsilon)^n\sum_{m\le L}\binom nm b_m(\epsilon/(1-\epsilon))^m$ give $\rho\to\epsilon\rho$ with the same $a,b_m$. This rescales $Z$ by a positive factor, which preserves $\mathbb{C}\setminus(-\infty,0]$, so the zero-free property is unchanged for every $\epsilon\in(0,1]$. This is a direct consequence of the ASS appendix, not a new result.
+
+\paragraph{Fluctuation proxy.} A single-point Monte-Carlo proxy (bump field, 100 sprinklings, $N=500$--$3000$) gives a standard deviation $3.4$--$4.0\times$ that of the minimal operator. This is evidence only that the discrete operator is noisier, not a statement about its stability.
+
+\section{A certified lower-coefficient family, $L=5$--$14$}\label{sec:family}
+\paragraph{Criterion.} Along the upper cut edge the zero count is $N=\Theta/\pi-1$. A sufficient condition for $N=0$ is that $\tilde g(x+i0)$ never enters the closed first quadrant. This is linear in $b$ once each grid point is assigned to $\mathrm{Re}<0$ or $\mathrm{Im}<0$; minimizing $\max|b_n|$ over IR-admissible $b$ is then a mixed-integer linear program (one binary per point of a 900-point subgrid, $a<0$, solved with HiGHS). The simpler condition ``$\mathrm{Im}\,\tilde g$ of fixed sign'' is infeasible for $L=5,6$.
+
+\paragraph{Results.} Each entry below has zero count $0$ on the full 6000-point grid; the Arb certificate was run for $L=5$--$10$, $12$ and $14$ (for $L\ge12$ the exterior radius is raised from $400$ to $2000$), while $L=11,13$ have the cut count only.
+\begin{center}
+\begin{tabular}{rrr}
+\toprule
+$L$ & $\min\max|b_n|$ & $a$\\\midrule
+5 & 90.20 (the candidate above has 99.3) & $-1.520$\\
+6 & 32.44 & $-1.432$\\
+7 & 17.53 & $-1.352$\\
+8 & 10.27 & $-1.318$\\
+9 & 6.67 & $-1.269$\\
+10 & 4.85 & $-1.202$\\
+11 & 3.87 & $-1.146$\\
+12 & 3.17 & $-1.113$\\
+13 & 2.54 & $-1.081$\\
+14 & 2.15 & $-1.052$\\\bottomrule
+\end{tabular}
+\end{center}
+For comparison the unstable minimal operator has $\max|b|=64/\sqrt6\approx26.1$, so stable choices with smaller coefficients exist from $L=7$ on. The minima are only within the quadrant criterion, and the optima are bang-bang (almost every $|b_n|$ equals the maximum). No closed-form all-$L$ family was found. Unsmeared single-point fluctuation proxies for $L=6,7,8$ give standard deviations of about $1.5,0.9,0.6$ times the minimal operator's, against about $3.7$ for the $L=5$ candidate; these are proxies, not proofs.
+
+\section{Series versus quadrature, and what is machine-checked}
+Machine-checked (Lean~4, no \texttt{sorry}): the five IR rows for the $L=5$ candidate and for the $L=8$ rounded optimum, and the pointwise step ``quadrant condition $\Rightarrow$ $\arg\notin[0,\pi/2]$''. Certified by interval arithmetic (not a classical proof): the zero count. Not machine-checked: the series derivation of $\tilde g$ from the ASS integral representation, the cut formula, the path-lifting step and the $\Gamma/\psi$ reductions.
+
+\section{Novelty}
+We read in full text the following papers and found no stable four-dimensional choice within this family, and no search for one: ASS \cite{ASS}, who state that none was found; Belenchia--Benincasa--Liberati \cite{BBL}, who list unstable modes as an open issue; Surya \cite{Surya2019}, who calls the existence of a stable subfamily an open question; and Sorkin \cite{Sorkin2007}, Benincasa--Dowker \cite{BenincasaDowker2010}, Dowker--Glaser \cite{DowkerGlaser2013} and Glaser \cite{Glaser2013}, which concern the minimal operator and its constants (Glaser's note derives closed forms for the constants and contains no stability analysis).
+
+\emph{Closest related work.} Saravani and Aslanbeigi \cite{SaravaniAslanbeigi2015} give an explicit retarded, Lorentz-invariant four-dimensional nonlocal operator of the same continuum form $a\phi+\int_{J^-}f(\tau^2)\phi$, with $a=-2$ and $f$ consisting of a delta-function term plus an exponential times a quadratic, and prove its stability by the same zero-count argument. Its kernel is a function of $\tau^2$ with a delta term, whereas the continuum average of a finite-$L$ ASS operator has kernels built from $e^{-\rho V}$ with $V\propto\tau^4$ times polynomials; as far as we can tell it is therefore not a member of the family treated here, and it is motivated by phenomenology rather than by the discrete operator. We have not proved that it lies outside the family. The present claim is thus restricted to explicit finite-$L$ coefficients of the ASS family; stable \emph{continuum} operators of this general form were already known.
+
+The remaining gaps in this screen are a systematic citation scan of ASS and of the Surya review beyond abstracts, and a code-repository search.
+
+\section{Limitations}
+\begin{itemize}
+\item \textbf{Continuum average only.} This is not stability of the discrete causal-set operator. Its fluctuations grow with $|b_n|$, and coefficients of about 100 make this worse; the candidate is stable in the continuum average but noisier when discrete. Damping of the fluctuations of the smeared operator is not shown (ASS say so for non-minimal members of the family); a sprinkling Monte-Carlo study is the natural next test.
+\item \textbf{Plane-wave modes only.} No well-posedness beyond plane-wave modes, and no interacting fields.
+\item \textbf{Computer-assisted certificate.} The zero count is an interval-arithmetic computation, not a classical proof. The series derivation is not machine-checked. The Lean files verify the IR identities and one pointwise step only.
+\item \textbf{Scope.} We make no claim about the stability of the discrete operator, about quantum gravity, or about curved backgrounds; the analysis is in flat four-dimensional spacetime.
+\end{itemize}
+
+\section*{Ancillary files}
+\texttt{cert.py} (Arb certificate) and \texttt{GCBCandidate.lean} (IR rows in Lean~4).
+
+\begin{thebibliography}{99}
+\bibitem{ASS} S.~Aslanbeigi, M.~Saravani, R.~D.~Sorkin, \emph{Generalized causal set d'Alembertians}, JHEP 06 (2014) 024, arXiv:1403.1622.
+\bibitem{BBL} A.~Belenchia, D.~M.~T.~Benincasa, S.~Liberati, \emph{Nonlocal scalar quantum field theory from causal sets}, JHEP 03 (2015) 036, arXiv:1411.6513.
+\bibitem{Sorkin2007} R.~D.~Sorkin, \emph{Does locality fail at intermediate length-scales?}, arXiv:gr-qc/0703099.
+\bibitem{BenincasaDowker2010} D.~M.~T.~Benincasa, F.~Dowker, \emph{The scalar curvature of a causal set}, arXiv:1001.2725.
+\bibitem{DowkerGlaser2013} F.~Dowker, L.~Glaser, \emph{Causal set d'Alembertians for various dimensions}, arXiv:1305.2588.
+\bibitem{Glaser2013} L.~Glaser, \emph{A closed form expression for the causal set d'Alembertian}, arXiv:1311.1701.
+\bibitem{SaravaniAslanbeigi2015} M.~Saravani, S.~Aslanbeigi, \emph{Dark matter from spacetime nonlocality}, Phys.\ Rev.\ D 92, 103504 (2015), arXiv:1502.01655.
+\bibitem{Surya2019} S.~Surya, \emph{The causal set approach to quantum gravity}, arXiv:1903.11544.
+\end{thebibliography}
+\end{document}

@@ -59,7 +59,7 @@ Last updated: 2026-12-05 ~23:25 IST. It is short on purpose. For the details, fo
 
 ## Honest status
 **UNVERIFIED CANDIDATE (23:40):** a stable 4D GCB operator at L = 5 (b₄ = 86, b₅ = −30). Two independent counting methods give 0 unstable zeros, across a whole region of 64 points. Review, novelty check and certification are pending. Details at the top of `research/12`.
-**Open-problem status (corrected 2026-12-06):** a stable 4D GCB operator (L=5 and a certified L=6–14 family) is an Arb-certified, Lean-checked-IR, continuum-average result (research/13). It is NOT a classical proof and NOT a QG theory; novelty screen was abstracts only; discrete-operator stability not shown. Lemma A is a small elementary observation.
+**NOVELTY NARROWED (10:00): arXiv:1502.01655 already has a stable 4D nonlocal causal-set operator (different family); our claim = only the ASS finite-L GCB family (research/13 §11).** **Open-problem status (corrected 2026-12-06):** a stable 4D GCB operator (L=5 and a certified L=6–14 family) is an Arb-certified, Lean-checked-IR, continuum-average result (research/13). It is NOT a classical proof and NOT a QG theory; novelty screen was abstracts only; discrete-operator stability not shown. Lemma A is a small elementary observation.
 - `black-hole-information-paradox/`: a parallel sub-project, started 2026-12-05, with its own CLAUDE.md, STATE.md, research, papers, lean and logs.
 
 ## Resume point (23:46, tokens ran low)
