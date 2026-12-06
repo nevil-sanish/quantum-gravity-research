@@ -72,6 +72,8 @@ When the user leaves the work running, for example overnight:
 
 ## Proving anything new
 
+0. **Before running ANY computation, Kaggle job, or proof (user, 2026-12-06): first check whether the result is already public.** Search papers (arXiv/INSPIRE), the web, and GitHub repos for the same data, proof or result. Record what you found (even "nothing found") in the log and in `research/10` before launching. Only run it if it is not already available. Also keep a list of what we have proven that is genuinely unsolved/open, and check GitHub for repos working on the same problem.
+
 1. **First check whether it is already proven**: in Mathlib, Physlib, other Lean repos, papers, textbooks and websites. If it is, use and cite that existing proof or source rather than writing a new one.
 2. **If we solve a currently unsolved problem, tell the user immediately.** This applies both to a *theoretical* solution (an argument or derivation on paper, not yet in Lean) and to a Lean-verified proof. Label which kind it is. A theoretical solution counts as a claim until it is checked, and it needs to be checked against the literature to make sure it really is open and really is new.
    Report it before doing anything else. State exactly what was proved, how it was checked (`lake build`, no `sorry`, `#print axioms`), and why we believe it is open.

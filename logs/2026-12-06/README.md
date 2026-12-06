@@ -2,3 +2,6 @@
 
 - 01-smeared-stability.md — step 15: smeared spectrum of L=5 candidate zero-free for all ε; fluctuations open; step 16: fluctuations damped (MC)
 - 02-step17-choice.md — step 17: chose D2 analytic stability criterion
+
+## 08:55 public-availability check
+Searched papers and GitHub (q5m-ai/causal-sets, ylty0713 replication, others): no published GCB dS stability or stable 4D coefficients. Added CLAUDE.md rule 0. Details in research/10.

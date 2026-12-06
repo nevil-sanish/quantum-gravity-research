@@ -69,3 +69,5 @@ Last updated: 2026-12-05 ~23:25 IST. It is short on purpose. For the details, fo
 - Then do an Arb-certified zero-free check, and if everything passes, formalize the IR-equation check in Lean.
 - The BH sub-project (`black-hole-information-paradox/STATE.md`) is waiting on its own Opus review.
 - Heavy compute goes to Kaggle only; the laptop is kept light.
+
+- 2026-12-06 08:55: public-availability check done for dS zero count (nothing public; see research/10). CLAUDE.md rule added.
