@@ -77,3 +77,5 @@ Rule added to CLAUDE.md (item 0 under "Proving anything new"): check public sour
 
 ## 2026-12-06 09:10 path check (user-requested final check, advisor)
 GCB track: on path (R3 within causal sets) but narrow, diminishing returns. Dropped: L=11/13 certs, coefficient-decay fit (polish). dS count (Kaggle gcb-ds-count) = last informative test here; re-check the pole correction (zeros = winding + 1) before interpreting. Next on-path question: discrete level (fluctuations/dynamics). To do: full-text novelty check (Glaser/Dowker–Glaser, Belenchia, 2018+ GCB papers).
+
+2026-12-06 09:30 novelty: full-text check found no pre-emption (details research/13 §10); gaps listed there.
