@@ -95,7 +95,7 @@ When the user leaves the work running, for example overnight:
 - At the end of every task, or whenever a meaningful step finishes, hand a Haiku agent (`model: "haiku"`) a complete factual summary, and have it append to that day's log. Haiku starts without context, so the summary must include file paths, results and dates. Log facts only: never claim something was solved or verified unless it was.
 
 ## Git and GitHub (user's instruction, 2026-12-05)
-- The repository is **private**: https://github.com/nevil-sanish/quantum-gravity-research (branch `main`).
+- The repository is **public** (made public by the user, 2026-12-06, third-party PDFs included on purpose; nothing deleted): https://github.com/nevil-sanish/quantum-gravity-research (branch `main`).
 - **Commit and push after every meaningful step and every new finding**: `git add -A && git commit -m "<what changed>" && git push`.
 - Commits are authored as the user, with no Claude trailers.
 - **Always work and push on `main`.** No feature branches (overrides the global branch rule for this project).
