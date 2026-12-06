@@ -22,6 +22,7 @@ Functions copied verbatim from computations/causal-set-stability/gcb.py (series 
 from functools import lru_cache
 
 import mpmath as mp
+F = lambda x: float(mp.re(x))
 
 mp.mp.dps = 30
 
@@ -300,7 +301,7 @@ def run_point(args):
         l0, l1 = lnE[i], lnE[i + 1]
         up.append(wind(lambda t, l0=l0, l1=l1: mp.mpc(-mp.exp(l1 + t * (l0 - l1)), TINY)))   # -E[i+1] -> -E[i]
         lo.append(wind(lambda t, l0=l0, l1=l1: mp.mpc(-mp.exp(l0 + t * (l1 - l0)), -TINY)))  # -E[i] -> -E[i+1]
-    res = {"tag": tag, "b": b_str, "a": float(a_val), "N0": N0, "p": p, "c_N0": float(cN), "radii": {}}
+    res = {"tag": tag, "b": b_str, "a": F(a_val), "N0": N0, "p": p, "c_N0": F(cN), "radii": {}}
     for k, R in enumerate(RADII):
         arc = wind(lambda t, R=R: R * mp.expj(mp.pi * (2 * t - 1) * (1 - 1e-12)))
         total = arc + mp.fsum(up[:k + 1]) + small + mp.fsum(lo[:k + 1])
@@ -309,10 +310,10 @@ def run_point(args):
             z = R * mp.expj(mp.pi * th)
             g = gfun(z)
             ph.append({"theta_over_pi": th, "arg_g": float(mp.arg(g)), "abs_g": float(abs(g)),
-                       "ratio_to_asym": (float(g / (cN * z ** (-p))) if (nz and cN != 0) else None)})
-        res["radii"][str(R)] = {"zeros_inside": float(total), "arc_winding": float(arc), "expected_arc": (-p if nz else 0),
+                       "ratio_to_asym": (float(mp.re(g / (cN * z ** (-p)))) if (nz and cN != 0) else None)})
+        res["radii"][str(R)] = {"zeros_inside": F(total), "arc_winding": F(arc), "expected_arc": (-p if nz else 0),
                                 "big_arc_samples": ph}
-    res["small_circle"] = float(small)
+    res["small_circle"] = F(small)
     tot = [res["radii"][str(R)]["zeros_inside"] for R in RADII]
     near_int = all(abs(x - round(x)) < 0.1 for x in tot)
     arc_ok = all(abs(res["radii"][str(R)]["arc_winding"] - res["radii"][str(R)]["expected_arc"]) < 0.1 for R in RADII)
