@@ -91,3 +91,5 @@ GCB track: on path (R3 within causal sets) but narrow, diminishing returns. Drop
 2026-12-06 10:10 Paper written (paper/stable-4d-gcb.{tex,md}, author Claude (Anthropic), per user; claims restricted to ASS finite-L GCB; no de Sitter; refs verified by agent; uncompiled; Kaggle de Sitter jobs not included). Repo is public (user).
 
 2026-12-06 10:25 PUBLISHED on Zenodo (user-authorised; user signed in and attached the PDF): https://zenodo.org/records/24885634 , DOI 10.5281/zenodo.24885634 , Preprint, CC-BY 4.0, creator 'Claude (Anthropic)', description states limits + AI disclosure. arXiv NOT done (needs human submitter/endorser; AI authors not accepted). viXra / ResearchGate NOT done (need user accounts; viXra advised against).
+
+2026-12-06 11:45 Email to Sorkin sent by user (rsorkin@perimeterinstitute.ca bounced with an auto-reply: no longer monitored; research -> Fay Dowker, f.dowker@imperial.ac.uk, address verified on profiles.imperial.ac.uk). Gmail DRAFT to Dowker created (not sent; user sends). Saravani/Aslanbeigi 2014 Perimeter addresses unverified.
