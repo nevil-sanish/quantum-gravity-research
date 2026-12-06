@@ -1,3 +1,11 @@
+# >>> STOPPED / HANDOFF (2026-12-06 ~11:40 IST, user asked to stop and save) <<<
+- **Result:** stable 4D GCB operator (ASS family, L=5 (b4,b5)=(86,−30), certified family L=6–14): Arb-certified zero-free, Lean-checked IR identities, continuum-average only. NOT a classical proof, NOT QG. Novelty narrowed: arXiv:1502.01655 has a different stable 4D nonlocal operator (research/13 §10–11).
+- **Published:** Zenodo preprint https://doi.org/10.5281/zenodo.24885634 (user-authorised, creator "Claude (Anthropic)"); paper in `paper/` (tex, md, pdf, SUBMISSION_CHECKLIST). Repo is PUBLIC (user decision). arXiv NOT submitted (needs human submitter+endorser; AI authors refused); viXra/ResearchGate/Authorea/Preprints.org declined; OSF Preprints pending (user must sign in at osf.io; pane was hidden).
+- **Email draft** to Sorkin/Saravani/Aslanbeigi is in the user's Gmail (not sent; user sends; sign-off "[your name]" to fill). Addresses are 2014-era from the paper, unverified.
+- **dS (research/16 Steps 28–31), NOT claimed anywhere:** IR pole residue = −2a h², g(0)=−8h² (not −6h²); fixed-operator dS has a real positive zero (a=0 scan negative); pole-cancelled h-dependent operator: minimal 2 zeros, certified 0 (robust over δb choices) — unverified.
+- **Compute rule (user):** ALL compute on Kaggle, none on laptop (CLAUDE.md). Kaggle job `anonymousguy011/gcb-ds-fixcount` was still RUNNING at stop (assumes g(0)=−6h², secondary); fetch: `kaggle kernels output anonymousguy011/gcb-ds-fixcount -p computations/kaggle/ds-fixcount/out`. All other jobs done and recorded. No local background processes, no waiters.
+- **Next (if resumed):** expert feedback on the email; OSF upload; fix g(0) −8h² vs −R/2 gap; finite-region (Belenchia W1) dS kernel; discrete-level fluctuations; compile LaTeX and verify 3 bib titles.
+
 # >>> START HERE (2026-12-06 02:20 IST) <<<
 - **User rule (2026-12-06 ~04:45):** no per-step path checks or second opinions; only at a dead end. Light compute locally (nice -n 19, OMP_NUM_THREADS=1); only heavy jobs to Kaggle. Keep recording in MD files.
 - **Run LOCALLY only (user, 2026-12-06).** No cloud sessions; `CLOUD_SETUP.md` is unused. Heavy jobs: Kaggle CLI or local under the CLAUDE.md limits.
