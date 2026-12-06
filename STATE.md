@@ -1,6 +1,5 @@
 # >>> START HERE (2026-12-06 02:20 IST) <<<
 - **User rule (2026-12-06 ~04:45):** no per-step path checks or second opinions; only at a dead end. Light compute locally (nice -n 19, OMP_NUM_THREADS=1); only heavy jobs to Kaggle. Keep recording in MD files.
-- **User, 2026-12-06 02:33:** skip per-step path checks and second opinions; do those only at a dead end or as a final check. Light compute runs locally (nice 19, OMP=1); only heavy jobs go to Kaggle.
 - **Run LOCALLY only (user, 2026-12-06).** No cloud sessions; `CLOUD_SETUP.md` is unused. Heavy jobs: Kaggle CLI or local under the CLAUDE.md limits.
 - **Model use:** Sonnet for nearly everything (reviews too); Haiku for chores/logs; Opus only if Sonnet fails.
 - **Step 26 (research/16):** curvature. Crude constant-shift model (−R/2 universal, 1510.04665): dS sign adds no unstable zeros to any certified GCB (L5–L14), minimal keeps 2. UNVERIFIED. Step 27: no dS kernel in the literature; Rouché tolerance ~r² inconclusive; AdS zero = continuum ξ=1/2 coupling below the BF bound (shared by all GCBs, not a defect). Next: derive the dS-invariant mean GCB F(Casimir) from exact dS interval volumes.
@@ -60,7 +59,7 @@ Last updated: 2026-12-05 ~23:25 IST. It is short on purpose. For the details, fo
 
 ## Honest status
 **UNVERIFIED CANDIDATE (23:40):** a stable 4D GCB operator at L = 5 (b₄ = 86, b₅ = −30). Two independent counting methods give 0 unstable zeros, across a whole region of 64 points. Review, novelty check and certification are pending. Details at the top of `research/12`.
-**Nothing open has been solved.** The only new item is Lemma A, a small elementary observation whose novelty is unconfirmed.
+**Open-problem status (corrected 2026-12-06):** a stable 4D GCB operator (L=5 and a certified L=6–14 family) is an Arb-certified, Lean-checked-IR, continuum-average result (research/13). It is NOT a classical proof and NOT a QG theory; novelty screen was abstracts only; discrete-operator stability not shown. Lemma A is a small elementary observation.
 - `black-hole-information-paradox/`: a parallel sub-project, started 2026-12-05, with its own CLAUDE.md, STATE.md, research, papers, lean and logs.
 
 ## Resume point (23:46, tokens ran low)

@@ -97,3 +97,6 @@ Both build with no sorry. The cut formula, the path-lifting step and the Γ/ψ r
 - The novelty check reads abstracts only.
 
 Details: research/15.
+
+## 9. Series-vs-quadrature check (2026-12-06 09:08, local, mpmath 30 digits)
+`gcb.gtilde` (direct quadrature of eq. (geng)) vs `gcb.gtilde4` (series used by the certificate), L=5 candidate (86, −30), 11 points incl. both cut edges (x ± 1e-12 i, x = −0.02, −0.5, −8, −60), small |Z| (0.01+0.02i) and large |Z| (200+30i): worst relative error 1.6e-25. Closes the "checked at one point, n=0" gap numerically (all n ≤ 5 at once); eq. (geng) itself is still taken from [ASS]. Lean re-run: `lake build` OK, no `sorry`; axioms of even1_k0/k1/k2, even2, even3 = propext, Classical.choice, Quot.sound.

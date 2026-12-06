@@ -74,3 +74,6 @@ Searched papers and GitHub for a published stability/spectrum of the GCB (Aslanb
 - GitHub: q5m-ai/causal-sets (BDG action continuum limits, curved-face short-displacement stability, some Lean; no GCB stability, no dS spectrum), ylty0713/causet-gcb-replication (ReScience replication of 1403.1622, flat space), tylernutting12 (BDG/dS curvature numerics), pikaism/Causal-set-wave (1+1D). None has stable 4D GCB coefficients or a dS zero count.
 - Verdict: dS zero count not public, so the run stays. Excerpts only were read; not full texts.
 Rule added to CLAUDE.md (item 0 under "Proving anything new"): check public sources before any run.
+
+## 2026-12-06 09:10 path check (user-requested final check, advisor)
+GCB track: on path (R3 within causal sets) but narrow, diminishing returns. Dropped: L=11/13 certs, coefficient-decay fit (polish). dS count (Kaggle gcb-ds-count) = last informative test here; re-check the pole correction (zeros = winding + 1) before interpreting. Next on-path question: discrete level (fluctuations/dynamics). To do: full-text novelty check (Glaser/Dowker–Glaser, Belenchia, 2018+ GCB papers).
