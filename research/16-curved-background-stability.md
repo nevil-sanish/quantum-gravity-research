@@ -56,3 +56,9 @@ Zeros in ℂ∖(−∞,−9h²/4] = keyhole winding + 1 (pole correction). NON-R
 | L5cand, MILP6–10 | 0 | 1 | 3 |
 | MILP11–14 | 0 | 1 | 5 (under-resolved) |
 **Reading (UNVERIFIED):** dS does NOT give a clean "stable" count: every operator, minimal included, gains zeros. Certified operators have 2 fewer than minimal at both h (L5–10), the same offset as flat. The extra zero(s) plausibly come from the unresolved IR pole (residue ≈ 2.6h² at Z=0): g ≈ c/Z − Z has a zero near Z = ±√c ≈ 1.6h, i.e. a real positive-Z zero, an artifact of the infinite-past-cone mean GCB failing the IR condition, not (yet) a physical dS instability. NOT shown: that these zeros are physical; that the pole correction (+1) is right. Next (on-path, light): impose an h-dependent IR condition (cancel the h² residue by adjusting b) or restrict to a finite region (Belenchia W₁), recount with finer grid; locate the zero(s) to see if real positive. Claim to avoid: "stable in de Sitter".
+
+## Step 29: pole-cancelled dS count (2026-12-09 local, `ds_fixcount.py`, `ds_fixcount_h01.json`) UNVERIFIED, non-rigorous
+Confirmed first (`ds_real.py`): for minimal and L5cand at h=0.1 g_dS has a real POSITIVE zero near Z≈0.15, from the IR pole g≈c/Z, c = 2.94h² (Z·g=0.0294 at Z=1e-4). So the extra zero in Step 28 is the pole artifact.
+Fix: min-norm shift δb (|δb|≲1.4e-3, O(h²)) so that Σ b_n R_n(h)=0 (R_n = lim Z·B_n), and a reset so g(0) = −Rℓ²/2 = −6h² (the −R/2 curvature coupling). Keyhole winding (no pole now, zeros = winding), h=0.1, 120 edge pts, maxstep ≤1.2:
+minimal: **2**; L5cand, MILP6–14: **0**. Same as flat. Running h=0.05, 0.2, 0.3 (ds_fixcount_b.log).
+Caveats: the O(h²) shift of b breaks the flat IR equations at O(h²) (allowed as curvature order, not derived); g(0)=−6h² is the assumed local limit, not derived from the kernel; grid non-rigorous; dS only, full past cone.
