@@ -87,3 +87,5 @@ GCB track: on path (R3 within causal sets) but narrow, diminishing returns. Drop
 2026-12-06 09:45 Kaggle gcb-ds-g0check launched (residue vs −2a h², g(0) after pole subtraction, slope; L5cand/minimal/MILP8 at h=0.03,0.05,0.1) to settle g(0)=−8h² (derivation) vs −6h² (assumed). Pending: gcb-ds-fixcount, gcb-ds-fixrobust (waiter running, ~600 s polls).
 
 2026-12-06 09:55 Kaggle gcb-a0-scan launched (a=0 exact stable search, L=5 line + random L=6,7; asymptotic g~ ~ 8π b0/Z² for a=0, Sonnet-derived, UNVERIFIED). User opinion asked on publishing: advised narrow arXiv preprint after finishing novelty check, stated limits, expert review; no publishing without user decision.
+
+2026-12-06 10:10 Paper written (paper/stable-4d-gcb.{tex,md}, author Claude (Anthropic), per user; claims restricted to ASS finite-L GCB; no de Sitter; refs verified by agent; uncompiled; Kaggle de Sitter jobs not included). Repo is public (user).
